@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:39:44.569830+00:00",
+  "updated_at": "2026-11-29T00:12:53.459424+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
   "count": 9,
   "sports_requested": [
@@ -19,170 +19,170 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401878752",
-      "sport": "soccer",
-      "league": "Premier League",
+      "id": "401910046",
+      "sport": "basketball",
+      "league": "NBA",
       "country": "",
       "home": {
-        "id": "373",
-        "name": "Ipswich Town"
+        "id": "27",
+        "name": "Washington Wizards"
       },
       "away": {
-        "id": "362",
-        "name": "Aston Villa"
+        "id": "19",
+        "name": "Orlando Magic"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "51'",
+      "status_detail": "5:11 - 4th",
       "score": null,
-      "venue": "Portman Road",
+      "venue": "Capital One Arena",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401882793",
-      "sport": "soccer",
-      "league": "La Liga",
+      "id": "401910047",
+      "sport": "basketball",
+      "league": "NBA",
       "country": "",
       "home": {
-        "id": "3751",
-        "name": "Elche"
+        "id": "30",
+        "name": "Charlotte Hornets"
       },
       "away": {
-        "id": "1068",
-        "name": "Atlético Madrid"
+        "id": "17",
+        "name": "Brooklyn Nets"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "49'",
+      "status_detail": "Halftime",
       "score": null,
-      "venue": "Estadio Martínez Valero",
+      "venue": "Spectrum Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401884726",
-      "sport": "soccer",
-      "league": "Bundesliga",
+      "id": "401892811",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
-        "id": "134",
-        "name": "VfB Stuttgart"
+        "id": "26",
+        "name": "Florida Panthers"
       },
       "away": {
-        "id": "125",
-        "name": "Eintracht Frankfurt"
+        "id": "20",
+        "name": "Tampa Bay Lightning"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "48'",
+      "status_detail": "14:53 - 2nd",
       "score": null,
-      "venue": "MHPArena",
+      "venue": "Amerant Bank Arena",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401874826",
-      "sport": "soccer",
-      "league": "Serie A",
+      "id": "401892812",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
-        "id": "239",
-        "name": "Torino"
+        "id": "5",
+        "name": "Detroit Red Wings"
       },
       "away": {
-        "id": "112",
-        "name": "Lazio"
+        "id": "27",
+        "name": "Nashville Predators"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "80'",
+      "status_detail": "17:04 - 1st",
       "score": null,
-      "venue": "Stadio Olimpico Grande Torino",
+      "venue": "Little Caesars Arena",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401875531",
-      "sport": "soccer",
-      "league": "Eredivisie",
+      "id": "401892816",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
-        "id": "148",
-        "name": "PSV Eindhoven"
+        "id": "7",
+        "name": "Carolina Hurricanes"
       },
       "away": {
-        "id": "3706",
-        "name": "Go Ahead Eagles"
+        "id": "14",
+        "name": "Ottawa Senators"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "HT",
+      "status_detail": "20:00 - 1st",
       "score": null,
-      "venue": "Philips Stadion",
+      "venue": "Lenovo Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401885393",
-      "sport": "soccer",
-      "league": "Primeira Liga",
+      "id": "401892817",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
-        "id": "21607",
-        "name": "Académico de Viseu"
+        "id": "19",
+        "name": "St. Louis Blues"
       },
       "away": {
-        "id": "21613",
-        "name": "Alverca"
+        "id": "23",
+        "name": "Washington Capitals"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "35'",
+      "status_detail": "17:46 - 1st",
       "score": null,
-      "venue": "Estádio do Fontelo",
+      "venue": "Enterprise Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401878329",
+      "id": "401841336",
       "sport": "soccer",
-      "league": "Scottish Premiership",
+      "league": "Brasileirão",
       "country": "",
       "home": {
-        "id": "266",
-        "name": "Motherwell"
+        "id": "6086",
+        "name": "Botafogo"
       },
       "away": {
-        "id": "258",
-        "name": "Hibernian"
+        "id": "9967",
+        "name": "Bahia"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "HT",
+      "status_detail": "12'",
       "score": null,
-      "venue": "Fir Park",
+      "venue": "Joao Havelange Stadium",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401933737",
+      "id": "401933722",
       "sport": "soccer",
       "league": "MLS",
       "country": "",
       "home": {
-        "id": "21300",
-        "name": "Charlotte FC"
+        "id": "18267",
+        "name": "FC Cincinnati"
       },
       "away": {
-        "id": "182",
-        "name": "Chicago Fire FC"
+        "id": "18986",
+        "name": "Nashville SC"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "HT",
+      "status_detail": "32'",
       "score": null,
-      "venue": "Bank of America Stadium",
+      "venue": "TQL Stadium",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
