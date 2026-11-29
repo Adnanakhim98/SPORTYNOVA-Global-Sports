@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T00:12:53.459424+00:00",
+  "updated_at": "2026-11-29T07:48:37.868627+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 9,
+  "count": 2,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,174 +19,6 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401910046",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "27",
-        "name": "Washington Wizards"
-      },
-      "away": {
-        "id": "19",
-        "name": "Orlando Magic"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "5:11 - 4th",
-      "score": null,
-      "venue": "Capital One Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910047",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "30",
-        "name": "Charlotte Hornets"
-      },
-      "away": {
-        "id": "17",
-        "name": "Brooklyn Nets"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "Halftime",
-      "score": null,
-      "venue": "Spectrum Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892811",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "26",
-        "name": "Florida Panthers"
-      },
-      "away": {
-        "id": "20",
-        "name": "Tampa Bay Lightning"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "14:53 - 2nd",
-      "score": null,
-      "venue": "Amerant Bank Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892812",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "5",
-        "name": "Detroit Red Wings"
-      },
-      "away": {
-        "id": "27",
-        "name": "Nashville Predators"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "17:04 - 1st",
-      "score": null,
-      "venue": "Little Caesars Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892816",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "7",
-        "name": "Carolina Hurricanes"
-      },
-      "away": {
-        "id": "14",
-        "name": "Ottawa Senators"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "20:00 - 1st",
-      "score": null,
-      "venue": "Lenovo Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892817",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "19",
-        "name": "St. Louis Blues"
-      },
-      "away": {
-        "id": "23",
-        "name": "Washington Capitals"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "17:46 - 1st",
-      "score": null,
-      "venue": "Enterprise Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401841336",
-      "sport": "soccer",
-      "league": "Brasileirão",
-      "country": "",
-      "home": {
-        "id": "6086",
-        "name": "Botafogo"
-      },
-      "away": {
-        "id": "9967",
-        "name": "Bahia"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "12'",
-      "score": null,
-      "venue": "Joao Havelange Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401933722",
-      "sport": "soccer",
-      "league": "MLS",
-      "country": "",
-      "home": {
-        "id": "18267",
-        "name": "FC Cincinnati"
-      },
-      "away": {
-        "id": "18986",
-        "name": "Nashville SC"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "32'",
-      "score": null,
-      "venue": "TQL Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
       "id": "1539443",
       "sport": "cricket",
       "league": "Cricket",
@@ -201,7 +33,28 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "IND is batting",
+      "status_detail": "NZ is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1555418",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1555418-1",
+        "name": "Kowloon Cricket Club"
+      },
+      "away": {
+        "id": "1555418-2",
+        "name": "Hong Kong Cricket Club"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "HKC is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
