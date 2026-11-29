@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T07:48:37.868627+00:00",
+  "updated_at": "2026-11-29T16:41:49.843003+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 2,
+  "count": 8,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -18,6 +18,132 @@
   "fetch_errors": [],
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
+    {
+      "id": "401878753",
+      "sport": "soccer",
+      "league": "Premier League",
+      "country": "",
+      "home": {
+        "id": "359",
+        "name": "Arsenal"
+      },
+      "away": {
+        "id": "382",
+        "name": "Manchester City"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "11'",
+      "score": null,
+      "venue": "Emirates Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401882794",
+      "sport": "soccer",
+      "league": "La Liga",
+      "country": "",
+      "home": {
+        "id": "90",
+        "name": "Deportivo"
+      },
+      "away": {
+        "id": "83",
+        "name": "Barcelona"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "64'",
+      "score": null,
+      "venue": "Riazor",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401884725",
+      "sport": "soccer",
+      "league": "Bundesliga",
+      "country": "",
+      "home": {
+        "id": "7911",
+        "name": "TSG Hoffenheim"
+      },
+      "away": {
+        "id": "3841",
+        "name": "FC Augsburg"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "12'",
+      "score": null,
+      "venue": "PreZero Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401876386",
+      "sport": "soccer",
+      "league": "Ligue 1",
+      "country": "",
+      "home": {
+        "id": "179",
+        "name": "Toulouse"
+      },
+      "away": {
+        "id": "169",
+        "name": "Stade Rennais"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "27'",
+      "score": null,
+      "venue": "Stadium Municipal de Toulouse",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401875532",
+      "sport": "soccer",
+      "league": "Eredivisie",
+      "country": "",
+      "home": {
+        "id": "2565",
+        "name": "PEC Zwolle"
+      },
+      "away": {
+        "id": "140",
+        "name": "AZ Alkmaar"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "HT",
+      "score": null,
+      "venue": "MAC³PARK Stadion",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401878330",
+      "sport": "soccer",
+      "league": "Scottish Premiership",
+      "country": "",
+      "home": {
+        "id": "262",
+        "name": "Heart of Midlothian"
+      },
+      "away": {
+        "id": "256",
+        "name": "Celtic"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "85'",
+      "score": null,
+      "venue": "Tynecastle Park",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
     {
       "id": "1539443",
       "sport": "cricket",
@@ -40,21 +166,21 @@
       "watch_links": []
     },
     {
-      "id": "1555418",
+      "id": "1562356",
       "sport": "cricket",
       "league": "Cricket",
       "country": "",
       "home": {
-        "id": "1555418-1",
-        "name": "Kowloon Cricket Club"
+        "id": "1562356-1",
+        "name": "Pakistan A"
       },
       "away": {
-        "id": "1555418-2",
-        "name": "Hong Kong Cricket Club"
+        "id": "1562356-2",
+        "name": "Sri Lanka A"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "HKC is batting",
+      "status_detail": "SLA is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
