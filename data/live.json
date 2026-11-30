@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T22:58:36.626780+00:00",
+  "updated_at": "2026-11-30T04:03:51.887624+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 13,
+  "count": 4,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,254 +19,65 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401892824",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "1",
-        "name": "Boston Bruins"
-      },
-      "away": {
-        "id": "22",
-        "name": "Vancouver Canucks"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "End of 1st",
-      "score": null,
-      "venue": "TD Garden",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873093",
+      "id": "401873086",
       "sport": "football",
       "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "24",
-        "name": "Los Angeles Chargers"
-      },
-      "away": {
-        "id": "17",
-        "name": "New England Patriots"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "12:28 - 3rd",
-      "score": null,
-      "venue": "SoFi Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873092",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "22",
-        "name": "Arizona Cardinals"
-      },
-      "away": {
-        "id": "28",
-        "name": "Washington Commanders"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "14:15 - 3rd",
-      "score": null,
-      "venue": "State Farm Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873091",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "25",
-        "name": "San Francisco 49ers"
-      },
-      "away": {
-        "id": "26",
-        "name": "Seattle Seahawks"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "Halftime",
-      "score": null,
-      "venue": "Levi's Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910054",
-      "sport": "basketball",
-      "league": "NBA",
       "country": "",
       "home": {
         "id": "5",
-        "name": "Cleveland Cavaliers"
-      },
-      "away": {
-        "id": "14",
-        "name": "Miami Heat"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "1:23 - 4th",
-      "score": null,
-      "venue": "Rocket Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910051",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "29",
-        "name": "Memphis Grizzlies"
+        "name": "Cleveland Browns"
       },
       "away": {
         "id": "13",
-        "name": "Los Angeles Lakers"
+        "name": "Las Vegas Raiders"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "10:10 - 4th",
+      "status_detail": "6:22 - 4th",
       "score": null,
-      "venue": "FedExForum",
+      "venue": "Huntington Bank Field",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401910052",
+      "id": "401910060",
       "sport": "basketball",
       "league": "NBA",
       "country": "",
       "home": {
-        "id": "24",
-        "name": "San Antonio Spurs"
+        "id": "23",
+        "name": "Sacramento Kings"
       },
       "away": {
-        "id": "2",
-        "name": "Boston Celtics"
+        "id": "16",
+        "name": "Minnesota Timberwolves"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "End of 3rd",
+      "status_detail": "9:07 - 4th",
       "score": null,
-      "venue": "Frost Bank Center",
+      "venue": "Golden 1 Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401910053",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "26",
-        "name": "Utah Jazz"
-      },
-      "away": {
-        "id": "21",
-        "name": "Phoenix Suns"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "3:44 - 2nd",
-      "score": null,
-      "venue": "Delta Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401841334",
+      "id": "401932000",
       "sport": "soccer",
-      "league": "Brasileirão",
+      "league": "Liga MX",
       "country": "",
       "home": {
-        "id": "874",
-        "name": "Corinthians"
+        "id": "218",
+        "name": "Cruz Azul"
       },
       "away": {
-        "id": "6273",
-        "name": "Grêmio"
+        "id": "228",
+        "name": "León"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "60'",
+      "status_detail": "HT",
       "score": null,
-      "venue": "Neo Química Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401841331",
-      "sport": "soccer",
-      "league": "Brasileirão",
-      "country": "",
-      "home": {
-        "id": "1936",
-        "name": "Internacional"
-      },
-      "away": {
-        "id": "6079",
-        "name": "Red Bull Bragantino"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "63'",
-      "score": null,
-      "venue": "Estadio Beira-Rio",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401841330",
-      "sport": "soccer",
-      "league": "Brasileirão",
-      "country": "",
-      "home": {
-        "id": "9169",
-        "name": "Mirassol"
-      },
-      "away": {
-        "id": "3458",
-        "name": "Athletico-PR"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "69'",
-      "score": null,
-      "venue": "Estadio Municipal José Maria de Campos Maia",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401841328",
-      "sport": "soccer",
-      "league": "Brasileirão",
-      "country": "",
-      "home": {
-        "id": "7632",
-        "name": "Atlético-MG"
-      },
-      "away": {
-        "id": "3454",
-        "name": "Vasco da Gama"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "29'",
-      "score": null,
-      "venue": "Arena MRV",
+      "venue": "Estadio Banorte",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -285,7 +96,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "NZ is batting",
+      "status_detail": "IND is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
