@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T15:57:01.090930+00:00",
+  "updated_at": "2026-12-01T06:32:43.786388+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 2,
+  "count": 1,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -34,27 +34,6 @@
       "start_time": null,
       "status": "live",
       "status_detail": "IND is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1564396",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1564396-1",
-        "name": "India A Women"
-      },
-      "away": {
-        "id": "1564396-2",
-        "name": "England A Women"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "EAW is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
