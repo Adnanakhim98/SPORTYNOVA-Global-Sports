@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T13:58:49.605548+00:00",
+  "updated_at": "2026-12-04T21:54:55.540996+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 6,
+  "count": 7,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -18,6 +18,69 @@
   "fetch_errors": [],
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
+    {
+      "id": "401880116",
+      "sport": "soccer",
+      "league": "Championship",
+      "country": "",
+      "home": {
+        "id": "398",
+        "name": "Sheffield United"
+      },
+      "away": {
+        "id": "371",
+        "name": "West Ham United"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "90'+6'",
+      "score": null,
+      "venue": "Bramall Lane",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401882786",
+      "sport": "soccer",
+      "league": "La Liga",
+      "country": "",
+      "home": {
+        "id": "96",
+        "name": "Alavés"
+      },
+      "away": {
+        "id": "88",
+        "name": "Espanyol"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "90'+1'",
+      "score": null,
+      "venue": "Mendizorrotza",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401885376",
+      "sport": "soccer",
+      "league": "Primeira Liga",
+      "country": "",
+      "home": {
+        "id": "2250",
+        "name": "Sporting CP"
+      },
+      "away": {
+        "id": "552",
+        "name": "Maritimo"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "73'",
+      "score": null,
+      "venue": "Estádio José Alvalade",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
     {
       "id": "1544879",
       "sport": "cricket",
@@ -61,48 +124,6 @@
       "watch_links": []
     },
     {
-      "id": "1561100",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1561100-1",
-        "name": "Nepal"
-      },
-      "away": {
-        "id": "1561100-2",
-        "name": "Italy"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "ITA is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1561101",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1561101-1",
-        "name": "Namibia"
-      },
-      "away": {
-        "id": "1561101-2",
-        "name": "Uganda"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "UGA is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
       "id": "1563425",
       "sport": "cricket",
       "league": "Cricket",
@@ -138,7 +159,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "SA is batting",
+      "status_detail": "BAN is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
