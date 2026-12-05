@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T03:19:08.912791+00:00",
+  "updated_at": "2026-12-05T12:25:01.915667+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 7,
+  "count": 4,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,90 +19,6 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401892856",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "19",
-        "name": "St. Louis Blues"
-      },
-      "away": {
-        "id": "4",
-        "name": "Chicago Blackhawks"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "9:32 - 3rd",
-      "score": null,
-      "venue": "Enterprise Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892857",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "22",
-        "name": "Vancouver Canucks"
-      },
-      "away": {
-        "id": "2",
-        "name": "Buffalo Sabres"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "13:07 - 2nd",
-      "score": null,
-      "venue": "Rogers Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892858",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "25",
-        "name": "Anaheim Ducks"
-      },
-      "away": {
-        "id": "124292",
-        "name": "Seattle Kraken"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "14:13 - 1st",
-      "score": null,
-      "venue": "Honda Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401909451",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "6",
-        "name": "Dallas Mavericks"
-      },
-      "away": {
-        "id": "24",
-        "name": "San Antonio Spurs"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "11:17 - 2nd",
-      "score": null,
-      "venue": "American Airlines Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
       "id": "1544879",
       "sport": "cricket",
       "league": "Cricket",
@@ -117,7 +33,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "WA is batting",
+      "status_detail": "NSW is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
@@ -138,7 +54,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "SA is batting",
+      "status_detail": "TAS is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
@@ -159,7 +75,28 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "JER is batting",
+      "status_detail": "UAE is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1561103",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1561103-1",
+        "name": "Canada"
+      },
+      "away": {
+        "id": "1561103-2",
+        "name": "Kuwait"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "KUW is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
