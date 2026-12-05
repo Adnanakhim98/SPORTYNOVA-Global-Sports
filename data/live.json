@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T21:54:55.540996+00:00",
+  "updated_at": "2026-12-05T03:19:08.912791+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
   "count": 7,
   "sports_requested": [
@@ -19,65 +19,86 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401880116",
-      "sport": "soccer",
-      "league": "Championship",
+      "id": "401892856",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
-        "id": "398",
-        "name": "Sheffield United"
+        "id": "19",
+        "name": "St. Louis Blues"
       },
       "away": {
-        "id": "371",
-        "name": "West Ham United"
+        "id": "4",
+        "name": "Chicago Blackhawks"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "90'+6'",
+      "status_detail": "9:32 - 3rd",
       "score": null,
-      "venue": "Bramall Lane",
+      "venue": "Enterprise Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401882786",
-      "sport": "soccer",
-      "league": "La Liga",
+      "id": "401892857",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
-        "id": "96",
-        "name": "Alavés"
+        "id": "22",
+        "name": "Vancouver Canucks"
       },
       "away": {
-        "id": "88",
-        "name": "Espanyol"
+        "id": "2",
+        "name": "Buffalo Sabres"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "90'+1'",
+      "status_detail": "13:07 - 2nd",
       "score": null,
-      "venue": "Mendizorrotza",
+      "venue": "Rogers Arena",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401885376",
-      "sport": "soccer",
-      "league": "Primeira Liga",
+      "id": "401892858",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
-        "id": "2250",
-        "name": "Sporting CP"
+        "id": "25",
+        "name": "Anaheim Ducks"
       },
       "away": {
-        "id": "552",
-        "name": "Maritimo"
+        "id": "124292",
+        "name": "Seattle Kraken"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "73'",
+      "status_detail": "14:13 - 1st",
       "score": null,
-      "venue": "Estádio José Alvalade",
+      "venue": "Honda Center",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401909451",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "6",
+        "name": "Dallas Mavericks"
+      },
+      "away": {
+        "id": "24",
+        "name": "San Antonio Spurs"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "11:17 - 2nd",
+      "score": null,
+      "venue": "American Airlines Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -117,49 +138,28 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "TAS is batting",
+      "status_detail": "SA is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "1563425",
+      "id": "1561102",
       "sport": "cricket",
       "league": "Cricket",
       "country": "",
       "home": {
-        "id": "1563425-1",
-        "name": "South Africa A"
+        "id": "1561102-1",
+        "name": "Jersey"
       },
       "away": {
-        "id": "1563425-2",
-        "name": "England Lions"
+        "id": "1561102-2",
+        "name": "United Arab Emirates"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "SAA is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1525665",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1525665-1",
-        "name": "South Africa"
-      },
-      "away": {
-        "id": "1525665-2",
-        "name": "Bangladesh"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "BAN is batting",
+      "status_detail": "JER is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
