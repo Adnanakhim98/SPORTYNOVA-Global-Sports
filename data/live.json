@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T10:41:03.303530+00:00",
+  "updated_at": "2026-12-06T19:01:32.989056+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 5,
+  "count": 10,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,107 +19,212 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "1544879",
-      "sport": "cricket",
-      "league": "Cricket",
+      "id": "401873098",
+      "sport": "football",
+      "league": "NFL",
       "country": "",
       "home": {
-        "id": "1544879-1",
-        "name": "New South Wales"
+        "id": "1",
+        "name": "Atlanta Falcons"
       },
       "away": {
-        "id": "1544879-2",
-        "name": "Western Australia"
+        "id": "8",
+        "name": "Detroit Lions"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "WA is batting",
+      "status_detail": "9:34 - 2nd",
       "score": null,
-      "venue": "",
+      "venue": "Mercedes-Benz Stadium",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "1544881",
-      "sport": "cricket",
-      "league": "Cricket",
+      "id": "401873100",
+      "sport": "football",
+      "league": "NFL",
       "country": "",
       "home": {
-        "id": "1544881-1",
-        "name": "South Australia"
+        "id": "3",
+        "name": "Chicago Bears"
       },
       "away": {
-        "id": "1544881-2",
-        "name": "Tasmania"
+        "id": "30",
+        "name": "Jacksonville Jaguars"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "TAS is batting",
+      "status_detail": "9:01 - 2nd",
       "score": null,
-      "venue": "",
+      "venue": "Soldier Field",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "1561104",
-      "sport": "cricket",
-      "league": "Cricket",
+      "id": "401873097",
+      "sport": "football",
+      "league": "NFL",
       "country": "",
       "home": {
-        "id": "1561104-1",
-        "name": "Nepal"
+        "id": "5",
+        "name": "Cleveland Browns"
       },
       "away": {
-        "id": "1561104-2",
-        "name": "Uganda"
+        "id": "4",
+        "name": "Cincinnati Bengals"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "UGA is batting",
+      "status_detail": "12:18 - 2nd",
       "score": null,
-      "venue": "",
+      "venue": "Huntington Bank Field",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "1561105",
-      "sport": "cricket",
-      "league": "Cricket",
+      "id": "401873102",
+      "sport": "football",
+      "league": "NFL",
       "country": "",
       "home": {
-        "id": "1561105-1",
-        "name": "Italy"
+        "id": "10",
+        "name": "Tennessee Titans"
       },
       "away": {
-        "id": "1561105-2",
-        "name": "Namibia"
+        "id": "28",
+        "name": "Washington Commanders"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "ITA is batting",
+      "status_detail": "10:50 - 2nd",
       "score": null,
-      "venue": "",
+      "venue": "Nissan Stadium",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "1554275",
-      "sport": "cricket",
-      "league": "Cricket",
+      "id": "401873099",
+      "sport": "football",
+      "league": "NFL",
       "country": "",
       "home": {
-        "id": "1554275-1",
-        "name": "India Women Under-19s"
+        "id": "18",
+        "name": "New Orleans Saints"
       },
       "away": {
-        "id": "1554275-2",
-        "name": "England Women Under-19s"
+        "id": "9",
+        "name": "Green Bay Packers"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "IWU is batting",
+      "status_detail": "7:26 - 2nd",
       "score": null,
-      "venue": "",
+      "venue": "Caesars Superdome",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873095",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "19",
+        "name": "New York Giants"
+      },
+      "away": {
+        "id": "25",
+        "name": "San Francisco 49ers"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "10:14 - 2nd",
+      "score": null,
+      "venue": "MetLife Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873101",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "27",
+        "name": "Tampa Bay Buccaneers"
+      },
+      "away": {
+        "id": "24",
+        "name": "Los Angeles Chargers"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "4:33 - 2nd",
+      "score": null,
+      "venue": "Raymond James Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401882782",
+      "sport": "soccer",
+      "league": "La Liga",
+      "country": "",
+      "home": {
+        "id": "2922",
+        "name": "Getafe"
+      },
+      "away": {
+        "id": "94",
+        "name": "Valencia"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "72'",
+      "score": null,
+      "venue": "Estadio Coliseum",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401885381",
+      "sport": "soccer",
+      "league": "Primeira Liga",
+      "country": "",
+      "home": {
+        "id": "12216",
+        "name": "Estoril"
+      },
+      "away": {
+        "id": "5309",
+        "name": "Vitória de Guimaraes"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "HT",
+      "score": null,
+      "venue": "Estádio António Coimbra da Mota",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401937455",
+      "sport": "soccer",
+      "league": "MLS",
+      "country": "",
+      "home": {
+        "id": "21300",
+        "name": "Charlotte FC"
+      },
+      "away": {
+        "id": "18267",
+        "name": "FC Cincinnati"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "90'",
+      "score": null,
+      "venue": "Bank of America Stadium",
       "source": "Kiwi Sports API",
       "watch_links": []
     }
