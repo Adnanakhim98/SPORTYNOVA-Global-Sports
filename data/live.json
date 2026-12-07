@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T01:23:21.195840+00:00",
+  "updated_at": "2026-12-07T10:13:19.763172+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 10,
+  "count": 2,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,212 +19,44 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401873107",
-      "sport": "football",
-      "league": "NFL",
+      "id": "1561107",
+      "sport": "cricket",
+      "league": "Cricket",
       "country": "",
       "home": {
-        "id": "23",
-        "name": "Pittsburgh Steelers"
+        "id": "1561107-1",
+        "name": "Canada"
       },
       "away": {
-        "id": "34",
-        "name": "Houston Texans"
+        "id": "1561107-2",
+        "name": "United Arab Emirates"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "15:00 - 1st",
+      "status_detail": "CAN is batting",
       "score": null,
-      "venue": "Acrisure Stadium",
+      "venue": "",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401937098",
-      "sport": "basketball",
-      "league": "NBA",
+      "id": "1564325",
+      "sport": "cricket",
+      "league": "Cricket",
       "country": "",
       "home": {
-        "id": "5",
-        "name": "Cleveland Cavaliers"
+        "id": "1564325-1",
+        "name": "Pakistan Under-19s"
       },
       "away": {
-        "id": "19",
-        "name": "Orlando Magic"
+        "id": "1564325-2",
+        "name": "England Under-19s"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "2:26 - 4th",
+      "status_detail": "PU is batting",
       "score": null,
-      "venue": "Rocket Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401937099",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "18",
-        "name": "New York Knicks"
-      },
-      "away": {
-        "id": "27",
-        "name": "Washington Wizards"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "3:16 - 4th",
-      "score": null,
-      "venue": "Madison Square Garden",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401937100",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "16",
-        "name": "Minnesota Timberwolves"
-      },
-      "away": {
-        "id": "12",
-        "name": "LA Clippers"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "Halftime",
-      "score": null,
-      "venue": "Target Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401937101",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "25",
-        "name": "Oklahoma City Thunder"
-      },
-      "away": {
-        "id": "13",
-        "name": "Los Angeles Lakers"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "9:10 - 3rd",
-      "score": null,
-      "venue": "Paycom Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892873",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "10",
-        "name": "Montreal Canadiens"
-      },
-      "away": {
-        "id": "14",
-        "name": "Ottawa Senators"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "8:16 - 2nd",
-      "score": null,
-      "venue": "Bell Centre",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892874",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "4",
-        "name": "Chicago Blackhawks"
-      },
-      "away": {
-        "id": "6",
-        "name": "Edmonton Oilers"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "10:04 - 2nd",
-      "score": null,
-      "venue": "United Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892875",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "25",
-        "name": "Anaheim Ducks"
-      },
-      "away": {
-        "id": "28",
-        "name": "Winnipeg Jets"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "10:01 - 1st",
-      "score": null,
-      "venue": "Honda Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892876",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "124292",
-        "name": "Seattle Kraken"
-      },
-      "away": {
-        "id": "2",
-        "name": "Buffalo Sabres"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "11:54 - 1st",
-      "score": null,
-      "venue": "Climate Pledge Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401937447",
-      "sport": "soccer",
-      "league": "MLS",
-      "country": "",
-      "home": {
-        "id": "9727",
-        "name": "Vancouver Whitecaps"
-      },
-      "away": {
-        "id": "191",
-        "name": "San Jose Earthquakes"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "81'",
-      "score": null,
-      "venue": "BC Place",
+      "venue": "",
       "source": "Kiwi Sports API",
       "watch_links": []
     }
