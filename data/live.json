@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T09:57:24.548860+00:00",
+  "updated_at": "2026-12-08T21:48:56.533582+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 1,
+  "count": 9,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,23 +19,191 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "1564399",
-      "sport": "cricket",
-      "league": "Cricket",
+      "id": "401880112",
+      "sport": "soccer",
+      "league": "Championship",
       "country": "",
       "home": {
-        "id": "1564399-1",
-        "name": "India A Women"
+        "id": "392",
+        "name": "Birmingham City"
       },
       "away": {
-        "id": "1564399-2",
-        "name": "England A Women"
+        "id": "395",
+        "name": "Watford"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "IAW is batting",
+      "status_detail": "90'+2'",
       "score": null,
-      "venue": "",
+      "venue": "St. Andrew's Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401880106",
+      "sport": "soccer",
+      "league": "Championship",
+      "country": "",
+      "home": {
+        "id": "371",
+        "name": "West Ham United"
+      },
+      "away": {
+        "id": "369",
+        "name": "Middlesbrough"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "90'+1'",
+      "score": null,
+      "venue": "London Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915289",
+      "sport": "soccer",
+      "league": "Champions League",
+      "country": "",
+      "home": {
+        "id": "887",
+        "name": "AEK Athens"
+      },
+      "away": {
+        "id": "432",
+        "name": "Galatasaray"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "86'",
+      "score": null,
+      "venue": "OPAP Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915288",
+      "sport": "soccer",
+      "league": "Champions League",
+      "country": "",
+      "home": {
+        "id": "104",
+        "name": "AS Roma"
+      },
+      "away": {
+        "id": "2250",
+        "name": "Sporting CP"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "88'",
+      "score": null,
+      "venue": "Olimpico",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915286",
+      "sport": "soccer",
+      "league": "Champions League",
+      "country": "",
+      "home": {
+        "id": "362",
+        "name": "Aston Villa"
+      },
+      "away": {
+        "id": "160",
+        "name": "Paris Saint-Germain"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "90'+2'",
+      "score": null,
+      "venue": "Villa Park",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915285",
+      "sport": "soccer",
+      "league": "Champions League",
+      "country": "",
+      "home": {
+        "id": "83",
+        "name": "Barcelona"
+      },
+      "away": {
+        "id": "382",
+        "name": "Manchester City"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "90'+1'",
+      "score": null,
+      "venue": "Spotify Camp Nou",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915284",
+      "sport": "soccer",
+      "league": "Champions League",
+      "country": "",
+      "home": {
+        "id": "132",
+        "name": "Bayern Munich"
+      },
+      "away": {
+        "id": "494",
+        "name": "Slavia Prague"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "90'+1'",
+      "score": null,
+      "venue": "Allianz Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915371",
+      "sport": "soccer",
+      "league": "Champions League",
+      "country": "",
+      "home": {
+        "id": "360",
+        "name": "Manchester United"
+      },
+      "away": {
+        "id": "11420",
+        "name": "RB Leipzig"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "90'+1'",
+      "score": null,
+      "venue": "Old Trafford",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915287",
+      "sport": "soccer",
+      "league": "Champions League",
+      "country": "",
+      "home": {
+        "id": "114",
+        "name": "Napoli"
+      },
+      "away": {
+        "id": "570",
+        "name": "Club Brugge"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "90'",
+      "score": null,
+      "venue": "Stadio Diego Armando Maradona",
       "source": "Kiwi Sports API",
       "watch_links": []
     }
