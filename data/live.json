@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T21:30:25.527042+00:00",
+  "updated_at": "2026-12-10T10:08:59.690756+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 14,
+  "count": 6,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,237 +19,6 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401880104",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "374",
-        "name": "Derby County"
-      },
-      "away": {
-        "id": "333",
-        "name": "Bristol City"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "89'",
-      "score": null,
-      "venue": "Pride Park",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401880103",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "314",
-        "name": "Lincoln City"
-      },
-      "away": {
-        "id": "336",
-        "name": "Stoke City"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "86'",
-      "score": null,
-      "venue": "LNER Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401880102",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "394",
-        "name": "Preston North End"
-      },
-      "away": {
-        "id": "385",
-        "name": "Portsmouth"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "87'",
-      "score": null,
-      "venue": "Deepdale",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401880101",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "376",
-        "name": "Southampton"
-      },
-      "away": {
-        "id": "379",
-        "name": "Burnley"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "71'",
-      "score": null,
-      "venue": "St. Mary's Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401915367",
-      "sport": "soccer",
-      "league": "Champions League",
-      "country": "",
-      "home": {
-        "id": "359",
-        "name": "Arsenal"
-      },
-      "away": {
-        "id": "86",
-        "name": "Real Madrid"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "69'",
-      "score": null,
-      "venue": "Emirates Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401915368",
-      "sport": "soccer",
-      "league": "Champions League",
-      "country": "",
-      "home": {
-        "id": "124",
-        "name": "Borussia Dortmund"
-      },
-      "away": {
-        "id": "110",
-        "name": "Internazionale"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "67'",
-      "score": null,
-      "venue": "Signal Iduna Park",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401915281",
-      "sport": "soccer",
-      "league": "Champions League",
-      "country": "",
-      "home": {
-        "id": "4411",
-        "name": "LASK Linz"
-      },
-      "away": {
-        "id": "436",
-        "name": "Fenerbahce"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "72'",
-      "score": null,
-      "venue": "Raiffeisen Arena (Linz)",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401915370",
-      "sport": "soccer",
-      "league": "Champions League",
-      "country": "",
-      "home": {
-        "id": "175",
-        "name": "Lens"
-      },
-      "away": {
-        "id": "2980",
-        "name": "Bodo/Glimt"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "72'",
-      "score": null,
-      "venue": "Stade Bollaert-Delelis",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401915369",
-      "sport": "soccer",
-      "league": "Champions League",
-      "country": "",
-      "home": {
-        "id": "364",
-        "name": "Liverpool"
-      },
-      "away": {
-        "id": "437",
-        "name": "FC Porto"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "71'",
-      "score": null,
-      "venue": "Anfield",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401915366",
-      "sport": "soccer",
-      "league": "Champions League",
-      "country": "",
-      "home": {
-        "id": "148",
-        "name": "PSV Eindhoven"
-      },
-      "away": {
-        "id": "1068",
-        "name": "Atlético Madrid"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "70'",
-      "score": null,
-      "venue": "Philips Stadion",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401915365",
-      "sport": "soccer",
-      "league": "Champions League",
-      "country": "",
-      "home": {
-        "id": "134",
-        "name": "VfB Stuttgart"
-      },
-      "away": {
-        "id": "166",
-        "name": "Lille"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "74'",
-      "score": null,
-      "venue": "MHPArena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
       "id": "1528711",
       "sport": "cricket",
       "league": "Cricket",
@@ -264,7 +33,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "AUS is batting",
+      "status_detail": "NZ is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
@@ -306,7 +75,70 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "SAW is batting",
+      "status_detail": "IW is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1539521",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1539521-1",
+        "name": "New Zealand Women"
+      },
+      "away": {
+        "id": "1539521-2",
+        "name": "Bangladesh Women"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "BW is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1561110",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1561110-1",
+        "name": "Nepal"
+      },
+      "away": {
+        "id": "1561110-2",
+        "name": "United Arab Emirates"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "UAE is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1561111",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1561111-1",
+        "name": "Kuwait"
+      },
+      "away": {
+        "id": "1561111-2",
+        "name": "Namibia"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "KUW is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
