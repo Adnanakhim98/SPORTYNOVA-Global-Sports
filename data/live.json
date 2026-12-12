@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T20:26:17.021041+00:00",
+  "updated_at": "2026-12-12T10:40:46.797555+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 8,
+  "count": 6,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,132 +19,6 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401880099",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "358",
-        "name": "Bolton Wanderers"
-      },
-      "away": {
-        "id": "352",
-        "name": "Wrexham"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "26'",
-      "score": null,
-      "venue": "Toughsheet Community Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401882773",
-      "sport": "soccer",
-      "league": "La Liga",
-      "country": "",
-      "home": {
-        "id": "3751",
-        "name": "Elche"
-      },
-      "away": {
-        "id": "243",
-        "name": "Sevilla"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "23'",
-      "score": null,
-      "venue": "Estadio Martínez Valero",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401884704",
-      "sport": "soccer",
-      "league": "Bundesliga",
-      "country": "",
-      "home": {
-        "id": "127",
-        "name": "Hamburg SV"
-      },
-      "away": {
-        "id": "133",
-        "name": "Schalke 04"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "HT",
-      "score": null,
-      "venue": "Volksparkstadion",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401874775",
-      "sport": "soccer",
-      "league": "Serie A",
-      "country": "",
-      "home": {
-        "id": "118",
-        "name": "Udinese"
-      },
-      "away": {
-        "id": "4057",
-        "name": "Frosinone"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "39'",
-      "score": null,
-      "venue": "Stadio Friuli",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401876375",
-      "sport": "soccer",
-      "league": "Ligue 1",
-      "country": "",
-      "home": {
-        "id": "172",
-        "name": "AJ Auxerre"
-      },
-      "away": {
-        "id": "179",
-        "name": "Toulouse"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "41'",
-      "score": null,
-      "venue": "Stade de l'Abbé-Deschamps",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401885375",
-      "sport": "soccer",
-      "league": "Primeira Liga",
-      "country": "",
-      "home": {
-        "id": "21607",
-        "name": "Académico de Viseu"
-      },
-      "away": {
-        "id": "15784",
-        "name": "Arouca"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "8'",
-      "score": null,
-      "venue": "Estádio do Fontelo",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
       "id": "1528711",
       "sport": "cricket",
       "league": "Cricket",
@@ -159,7 +33,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "NZ is batting",
+      "status_detail": "AUS is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
@@ -181,6 +55,90 @@
       "start_time": null,
       "status": "live",
       "status_detail": "SAW is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1539522",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1539522-1",
+        "name": "New Zealand Women"
+      },
+      "away": {
+        "id": "1539522-2",
+        "name": "Bangladesh Women"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "BW is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1561112",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1561112-1",
+        "name": "Nepal"
+      },
+      "away": {
+        "id": "1561112-2",
+        "name": "Jersey"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "NEP is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1561113",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1561113-1",
+        "name": "Canada"
+      },
+      "away": {
+        "id": "1561113-2",
+        "name": "Namibia"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "CAN is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1566118",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1566118-1",
+        "name": "United Arab Emirates Women Under-19s"
+      },
+      "away": {
+        "id": "1566118-2",
+        "name": "Nepal Women Under-19s"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "UAE is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
