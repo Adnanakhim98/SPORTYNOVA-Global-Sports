@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T16:59:23.640366+00:00",
+  "updated_at": "2026-12-14T07:00:06.320687+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 11,
+  "count": 4,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,231 +19,84 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401879208",
-      "sport": "soccer",
-      "league": "Premier League",
-      "country": "",
-      "home": {
-        "id": "388",
-        "name": "Coventry City"
-      },
-      "away": {
-        "id": "362",
-        "name": "Aston Villa"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "29'",
-      "score": null,
-      "venue": "Coventry Building Society Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401882774",
-      "sport": "soccer",
-      "league": "La Liga",
-      "country": "",
-      "home": {
-        "id": "90",
-        "name": "Deportivo"
-      },
-      "away": {
-        "id": "93",
-        "name": "Athletic Club"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "83'",
-      "score": null,
-      "venue": "Riazor",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401884707",
-      "sport": "soccer",
-      "league": "Bundesliga",
-      "country": "",
-      "home": {
-        "id": "7911",
-        "name": "TSG Hoffenheim"
-      },
-      "away": {
-        "id": "132",
-        "name": "Bayern Munich"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "29'",
-      "score": null,
-      "venue": "PreZero Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401876369",
-      "sport": "soccer",
-      "league": "Ligue 1",
-      "country": "",
-      "home": {
-        "id": "169",
-        "name": "Stade Rennais"
-      },
-      "away": {
-        "id": "174",
-        "name": "AS Monaco"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "44'",
-      "score": null,
-      "venue": "Roazhon Park",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401875519",
-      "sport": "soccer",
-      "league": "Eredivisie",
-      "country": "",
-      "home": {
-        "id": "140",
-        "name": "AZ Alkmaar"
-      },
-      "away": {
-        "id": "147",
-        "name": "NEC Nijmegen"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "56'",
-      "score": null,
-      "venue": "AFAS Stadion",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401885374",
-      "sport": "soccer",
-      "league": "Primeira Liga",
-      "country": "",
-      "home": {
-        "id": "21581",
-        "name": "Casa Pia"
-      },
-      "away": {
-        "id": "3472",
-        "name": "C.D. Nacional"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "72'",
-      "score": null,
-      "venue": "Estádio Municipal de Rio Maior",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401885370",
-      "sport": "soccer",
-      "league": "Primeira Liga",
-      "country": "",
-      "home": {
-        "id": "3696",
-        "name": "Moreirense"
-      },
-      "away": {
-        "id": "12698",
-        "name": "FC Famalicao"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "70'",
-      "score": null,
-      "venue": "Estádio Comendador Joaquim de Almeida Freitas",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1561115",
+      "id": "1561116",
       "sport": "cricket",
       "league": "Cricket",
       "country": "",
       "home": {
-        "id": "1561115-1",
-        "name": "Italy"
+        "id": "1561116-1",
+        "name": "Nepal"
       },
       "away": {
-        "id": "1561115-2",
-        "name": "United Arab Emirates"
+        "id": "1561116-2",
+        "name": "Canada"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "NEP is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1561117",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1561117-1",
+        "name": "Jersey"
+      },
+      "away": {
+        "id": "1561117-2",
+        "name": "Namibia"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "NAM is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1546804",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1546804-1",
+        "name": "Haryana"
+      },
+      "away": {
+        "id": "1546804-2",
+        "name": "Hyderabad (India)"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "H( is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1566122",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1566122-1",
+        "name": "United Arab Emirates Women Under-19s"
+      },
+      "away": {
+        "id": "1566122-2",
+        "name": "Sri Lanka Women Under-19s"
       },
       "start_time": null,
       "status": "live",
       "status_detail": "UAE is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1529235",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1529235-1",
-        "name": "India"
-      },
-      "away": {
-        "id": "1529235-2",
-        "name": "Sri Lanka"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "SL is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1566121",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1566121-1",
-        "name": "India Women Under-19s"
-      },
-      "away": {
-        "id": "1566121-2",
-        "name": "Pakistan Women Under-19s"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "PWU is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1525669",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1525669-1",
-        "name": "South Africa"
-      },
-      "away": {
-        "id": "1525669-2",
-        "name": "Bangladesh"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "BAN is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
