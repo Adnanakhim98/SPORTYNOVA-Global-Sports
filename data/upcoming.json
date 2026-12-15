@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14T07:00:06.320687+00:00",
+  "updated_at": "2026-12-15T03:28:14.692938+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 19,
+  "count": 22,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,23 +19,65 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401873123",
-      "sport": "football",
-      "league": "NFL",
+      "id": "401942633",
+      "sport": "basketball",
+      "league": "WNBA",
       "country": "",
       "home": {
-        "id": "30",
-        "name": "Jacksonville Jaguars"
+        "id": "131935",
+        "name": "Toronto Tempo"
       },
       "away": {
-        "id": "23",
-        "name": "Pittsburgh Steelers"
+        "id": "16",
+        "name": "Washington Mystics"
       },
       "start_time": null,
       "status": "upcoming",
-      "status_detail": "12/14 - 8:15 PM EST",
+      "status_detail": "5/7 - 7:30 PM EDT",
       "score": null,
-      "venue": "EverBank Stadium",
+      "venue": "Coca-Cola Coliseum",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401942634",
+      "sport": "basketball",
+      "league": "WNBA",
+      "country": "",
+      "home": {
+        "id": "4",
+        "name": "Houston Comets"
+      },
+      "away": {
+        "id": "9",
+        "name": "New York Liberty"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "5/7 - 7:30 PM EDT",
+      "score": null,
+      "venue": "Toyota Center (Houston)",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401942635",
+      "sport": "basketball",
+      "league": "WNBA",
+      "country": "",
+      "home": {
+        "id": "132052",
+        "name": "Portland Fire"
+      },
+      "away": {
+        "id": "11",
+        "name": "Phoenix Mercury"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "5/7 - 10:00 PM EDT",
+      "score": null,
+      "venue": "Moda Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -376,42 +418,63 @@
       "watch_links": []
     },
     {
-      "id": "1564401",
+      "id": "1563431",
       "sport": "cricket",
       "league": "Cricket",
       "country": "",
       "home": {
-        "id": "1564401-1",
-        "name": "India A Women"
+        "id": "1563431-1",
+        "name": "Sri Lanka Women"
       },
       "away": {
-        "id": "1564401-2",
-        "name": "England A Women"
+        "id": "1563431-2",
+        "name": "Australia Women"
       },
       "start_time": null,
       "status": "upcoming",
-      "status_detail": "India A Women v England A Women",
+      "status_detail": "Sri Lanka Women v Australia Women",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "1566123",
+      "id": "1566124",
       "sport": "cricket",
       "league": "Cricket",
       "country": "",
       "home": {
-        "id": "1566123-1",
-        "name": "Bangladesh Women Under-19s"
+        "id": "1566124-1",
+        "name": "India Women Under-19s"
       },
       "away": {
-        "id": "1566123-2",
-        "name": "Nepal Women Under-19s"
+        "id": "1566124-2",
+        "name": "Thailand Women Under-19s"
       },
       "start_time": null,
       "status": "upcoming",
-      "status_detail": "Bangladesh Women Under-19s v Nepal Women Under-19s",
+      "status_detail": "India Women Under-19s v Thailand Women Under-19s",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1566125",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1566125-1",
+        "name": "Indonesia Women Under-19s"
+      },
+      "away": {
+        "id": "1566125-2",
+        "name": "Pakistan Women Under-19s"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Indonesia Women Under-19s v Pakistan Women Under-19s",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
