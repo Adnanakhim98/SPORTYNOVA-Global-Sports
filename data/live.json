@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T23:42:21.569670+00:00",
+  "updated_at": "2026-12-16T10:55:51.420652+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 1,
+  "count": 5,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,21 +19,105 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "1564611",
+      "id": "1546825",
       "sport": "cricket",
       "league": "Cricket",
       "country": "",
       "home": {
-        "id": "1564611-1",
-        "name": "West Indies Women"
+        "id": "1546825-1",
+        "name": "Services"
       },
       "away": {
-        "id": "1564611-2",
-        "name": "Pakistan Women"
+        "id": "1546825-2",
+        "name": "Hyderabad (India)"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "PW is batting",
+      "status_detail": "SER is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1566126",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1566126-1",
+        "name": "United Arab Emirates Women Under-19s"
+      },
+      "away": {
+        "id": "1566126-2",
+        "name": "Bangladesh Women Under-19s"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "UAE is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1543893",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1543893-1",
+        "name": "South Africa Women"
+      },
+      "away": {
+        "id": "1543893-2",
+        "name": "India Women"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "IW is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1529236",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1529236-1",
+        "name": "India"
+      },
+      "away": {
+        "id": "1529236-2",
+        "name": "Sri Lanka"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "IND is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1566127",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1566127-1",
+        "name": "Nepal Women Under-19s"
+      },
+      "away": {
+        "id": "1566127-2",
+        "name": "Sri Lanka Women Under-19s"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "NWU is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
