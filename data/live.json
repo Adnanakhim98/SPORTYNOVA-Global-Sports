@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T08:00:19.162415+00:00",
+  "updated_at": "2026-12-17T15:16:03.331777+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 2,
+  "count": 3,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -55,6 +55,27 @@
       "start_time": null,
       "status": "live",
       "status_detail": "CAN is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1525671",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1525671-1",
+        "name": "South Africa"
+      },
+      "away": {
+        "id": "1525671-2",
+        "name": "England"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "ENG is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
