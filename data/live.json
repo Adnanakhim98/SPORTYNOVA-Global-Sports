@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:07:24.586229+00:00",
+  "updated_at": "2026-12-18T15:53:35.808631+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
   "count": 6,
   "sports_requested": [
@@ -54,28 +54,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "SA is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1539524",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1539524-1",
-        "name": "New Zealand Women"
-      },
-      "away": {
-        "id": "1539524-2",
-        "name": "Bangladesh Women"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "NZW is batting",
+      "status_detail": "ENG is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
@@ -138,7 +117,28 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "AW is batting",
+      "status_detail": "SLW is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1566128",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1566128-1",
+        "name": "Pakistan Women Under-19s"
+      },
+      "away": {
+        "id": "1566128-2",
+        "name": "Sri Lanka Women Under-19s"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "SLW is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
