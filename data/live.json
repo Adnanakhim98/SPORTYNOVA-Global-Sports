@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T20:17:47.766145+00:00",
+  "updated_at": "2026-12-18T23:48:38.839188+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 7,
+  "count": 2,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -18,111 +18,6 @@
   "fetch_errors": [],
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
-    {
-      "id": "401891810",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "14",
-        "name": "Ottawa Senators"
-      },
-      "away": {
-        "id": "4",
-        "name": "Chicago Blackhawks"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "17:46 - 3rd",
-      "score": null,
-      "venue": "PSD Bank Dome",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401880078",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "383",
-        "name": "West Bromwich Albion"
-      },
-      "away": {
-        "id": "398",
-        "name": "Sheffield United"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "15'",
-      "score": null,
-      "venue": "The Hawthorns",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401884700",
-      "sport": "soccer",
-      "league": "Bundesliga",
-      "country": "",
-      "home": {
-        "id": "132",
-        "name": "Bayern Munich"
-      },
-      "away": {
-        "id": "137",
-        "name": "Werder Bremen"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "45'+2'",
-      "score": null,
-      "venue": "Allianz Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401874996",
-      "sport": "soccer",
-      "league": "Serie A",
-      "country": "",
-      "home": {
-        "id": "113",
-        "name": "Lecce"
-      },
-      "away": {
-        "id": "110",
-        "name": "Internazionale"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "31'",
-      "score": null,
-      "venue": "Via Del Mare",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401875503",
-      "sport": "soccer",
-      "league": "Eredivisie",
-      "country": "",
-      "home": {
-        "id": "3735",
-        "name": "Telstar"
-      },
-      "away": {
-        "id": "156",
-        "name": "Willem II"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "60'",
-      "score": null,
-      "venue": "711 Stadion",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
     {
       "id": "1528712",
       "sport": "cricket",
