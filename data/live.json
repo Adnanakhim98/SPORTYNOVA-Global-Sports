@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T23:48:38.839188+00:00",
+  "updated_at": "2026-12-19T03:45:48.927316+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 2,
+  "count": 5,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -18,6 +18,69 @@
   "fetch_errors": [],
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
+    {
+      "id": "401892959",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "17",
+        "name": "Colorado Avalanche"
+      },
+      "away": {
+        "id": "7",
+        "name": "Carolina Hurricanes"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "2:55 - 2nd",
+      "score": null,
+      "venue": "Ball Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401892960",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "37",
+        "name": "Vegas Golden Knights"
+      },
+      "away": {
+        "id": "12",
+        "name": "New York Islanders"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "End of 1st",
+      "score": null,
+      "venue": "T-Mobile Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401938809",
+      "sport": "soccer",
+      "league": "MLS",
+      "country": "",
+      "home": {
+        "id": "9727",
+        "name": "Vancouver Whitecaps"
+      },
+      "away": {
+        "id": "189",
+        "name": "New England Revolution"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "64'",
+      "score": null,
+      "venue": "BC Place",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
     {
       "id": "1528712",
       "sport": "cricket",
