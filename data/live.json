@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T19:13:35.789143+00:00",
+  "updated_at": "2026-12-19T22:26:07.414396+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 11,
+  "count": 6,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,149 +19,65 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401892961",
-      "sport": "hockey",
-      "league": "NHL",
+      "id": "401873125",
+      "sport": "football",
+      "league": "NFL",
       "country": "",
       "home": {
-        "id": "11",
-        "name": "New Jersey Devils"
+        "id": "21",
+        "name": "Philadelphia Eagles"
       },
       "away": {
-        "id": "1",
-        "name": "Boston Bruins"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "16:31 - 3rd",
-      "score": null,
-      "venue": "Prudential Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892962",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
         "id": "26",
-        "name": "Florida Panthers"
-      },
-      "away": {
-        "id": "3",
-        "name": "Calgary Flames"
+        "name": "Seattle Seahawks"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "13:45 - 2nd",
+      "status_detail": "1:03 - 1st",
       "score": null,
-      "venue": "Amerant Bank Arena",
+      "venue": "Lincoln Financial Field",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401879200",
-      "sport": "soccer",
-      "league": "Premier League",
+      "id": "401892963",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
-        "id": "364",
-        "name": "Liverpool"
+        "id": "6",
+        "name": "Edmonton Oilers"
       },
       "away": {
-        "id": "367",
-        "name": "Tottenham Hotspur"
+        "id": "129764",
+        "name": "Utah Mammoth"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "87'",
+      "status_detail": "End of 2nd",
       "score": null,
-      "venue": "Anfield",
+      "venue": "Rogers Place",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401882760",
-      "sport": "soccer",
-      "league": "La Liga",
-      "country": "",
-      "home": {
-        "id": "97",
-        "name": "Osasuna"
-      },
-      "away": {
-        "id": "102",
-        "name": "Villarreal"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "80'",
-      "score": null,
-      "venue": "El Sadar",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401884699",
-      "sport": "soccer",
-      "league": "Bundesliga",
-      "country": "",
-      "home": {
-        "id": "11420",
-        "name": "RB Leipzig"
-      },
-      "away": {
-        "id": "124",
-        "name": "Borussia Dortmund"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "83'",
-      "score": null,
-      "venue": "Red Bull Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401875508",
-      "sport": "soccer",
-      "league": "Eredivisie",
-      "country": "",
-      "home": {
-        "id": "143",
-        "name": "Fortuna Sittard"
-      },
-      "away": {
-        "id": "151",
-        "name": "Sparta Rotterdam"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "71'",
-      "score": null,
-      "venue": "Fortuna Sittard Stadion",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401885366",
+      "id": "401885364",
       "sport": "soccer",
       "league": "Primeira Liga",
       "country": "",
       "home": {
-        "id": "21613",
-        "name": "Alverca"
+        "id": "15784",
+        "name": "Arouca"
       },
       "away": {
-        "id": "3699",
-        "name": "Gil Vicente"
+        "id": "21581",
+        "name": "Casa Pia"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "48'",
+      "status_detail": "90'+1'",
       "score": null,
-      "venue": "Complexo Desportivo FC Alverca",
+      "venue": "Estádio Municipal de Arouca",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -202,27 +118,6 @@
       "start_time": null,
       "status": "live",
       "status_detail": "SA is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1529237",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1529237-1",
-        "name": "India"
-      },
-      "away": {
-        "id": "1529237-2",
-        "name": "Sri Lanka"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "IND is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
