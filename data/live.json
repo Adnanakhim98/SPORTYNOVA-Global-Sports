@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T06:51:06.473739+00:00",
+  "updated_at": "2026-12-20T13:01:40.590888+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 4,
+  "count": 8,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,6 +19,69 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
+      "id": "401874836",
+      "sport": "soccer",
+      "league": "Serie A",
+      "country": "",
+      "home": {
+        "id": "109",
+        "name": "Fiorentina"
+      },
+      "away": {
+        "id": "107",
+        "name": "Bologna"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "68'",
+      "score": null,
+      "venue": "Stadio Artemio Franchi",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401875506",
+      "sport": "soccer",
+      "league": "Eredivisie",
+      "country": "",
+      "home": {
+        "id": "147",
+        "name": "NEC Nijmegen"
+      },
+      "away": {
+        "id": "2726",
+        "name": "ADO Den Haag"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "87'",
+      "score": null,
+      "venue": "Goffertstadion",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401878308",
+      "sport": "soccer",
+      "league": "Scottish Premiership",
+      "country": "",
+      "home": {
+        "id": "263",
+        "name": "Aberdeen"
+      },
+      "away": {
+        "id": "256",
+        "name": "Celtic"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "HT",
+      "score": null,
+      "venue": "Pittodrie Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
       "id": "1528712",
       "sport": "cricket",
       "league": "Cricket",
@@ -33,7 +96,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "NZ is batting",
+      "status_detail": "AUS is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
@@ -75,7 +138,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "UAE is batting",
+      "status_detail": "NAM is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
@@ -96,7 +159,28 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "AW is batting",
+      "status_detail": "SLW is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1566130",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1566130-1",
+        "name": "India Women Under-19s"
+      },
+      "away": {
+        "id": "1566130-2",
+        "name": "Sri Lanka Women Under-19s"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "SLW is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
