@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:53:14.965902+00:00",
+  "updated_at": "2026-12-20T21:03:00.750750+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
   "count": 143,
   "sports_requested": [
@@ -19,23 +19,338 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401892970",
-      "sport": "hockey",
-      "league": "NHL",
+      "id": "401873131",
+      "sport": "football",
+      "league": "NFL",
       "country": "",
       "home": {
-        "id": "1",
-        "name": "Boston Bruins"
+        "id": "10",
+        "name": "Tennessee Titans"
       },
       "away": {
-        "id": "15",
-        "name": "Philadelphia Flyers"
+        "id": "11",
+        "name": "Indianapolis Colts"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "1:28 - 4th",
+      "score": null,
+      "venue": "Nissan Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873128",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "23",
+        "name": "Pittsburgh Steelers"
+      },
+      "away": {
+        "id": "33",
+        "name": "Baltimore Ravens"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "0:24 - 4th",
+      "score": null,
+      "venue": "Acrisure Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873134",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "27",
+        "name": "Tampa Bay Buccaneers"
+      },
+      "away": {
+        "id": "18",
+        "name": "New Orleans Saints"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "2:00 - 4th",
+      "score": null,
+      "venue": "Raymond James Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873129",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "29",
+        "name": "Carolina Panthers"
+      },
+      "away": {
+        "id": "4",
+        "name": "Cincinnati Bengals"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "2:21 - 4th",
+      "score": null,
+      "venue": "Bank of America Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873132",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "34",
+        "name": "Houston Texans"
+      },
+      "away": {
+        "id": "30",
+        "name": "Jacksonville Jaguars"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "3:23 - 4th",
+      "score": null,
+      "venue": "Reliant Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873135",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "22",
+        "name": "Arizona Cardinals"
+      },
+      "away": {
+        "id": "20",
+        "name": "New York Jets"
       },
       "start_time": null,
       "status": "upcoming",
-      "status_detail": "12/20 - 1:00 PM EST",
+      "status_detail": "12/20 - 4:05 PM EST",
       "score": null,
-      "venue": "TD Garden",
+      "venue": "State Farm Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873137",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "13",
+        "name": "Las Vegas Raiders"
+      },
+      "away": {
+        "id": "7",
+        "name": "Denver Broncos"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "12/20 - 4:25 PM EST",
+      "score": null,
+      "venue": "Allegiant Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873136",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "14",
+        "name": "Los Angeles Rams"
+      },
+      "away": {
+        "id": "6",
+        "name": "Dallas Cowboys"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "12/20 - 4:25 PM EST",
+      "score": null,
+      "venue": "SoFi Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873138",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "16",
+        "name": "Minnesota Vikings"
+      },
+      "away": {
+        "id": "8",
+        "name": "Detroit Lions"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "12/20 - 8:20 PM EST",
+      "score": null,
+      "venue": "U.S. Bank Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873139",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "12",
+        "name": "Kansas City Chiefs"
+      },
+      "away": {
+        "id": "17",
+        "name": "New England Patriots"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "12/21 - 8:15 PM EST",
+      "score": null,
+      "venue": "Arrowhead Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873130",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "19",
+        "name": "New York Giants"
+      },
+      "away": {
+        "id": "5",
+        "name": "Cleveland Browns"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "Final",
+      "score": null,
+      "venue": "MetLife Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873127",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "28",
+        "name": "Washington Commanders"
+      },
+      "away": {
+        "id": "1",
+        "name": "Atlanta Falcons"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "Final",
+      "score": null,
+      "venue": "Northwest Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873133",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "9",
+        "name": "Green Bay Packers"
+      },
+      "away": {
+        "id": "15",
+        "name": "Miami Dolphins"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "Final",
+      "score": null,
+      "venue": "Lambeau Field",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873124",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "24",
+        "name": "Los Angeles Chargers"
+      },
+      "away": {
+        "id": "25",
+        "name": "San Francisco 49ers"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "Final",
+      "score": null,
+      "venue": "SoFi Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873125",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "21",
+        "name": "Philadelphia Eagles"
+      },
+      "away": {
+        "id": "26",
+        "name": "Seattle Seahawks"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "Final",
+      "score": null,
+      "venue": "Lincoln Financial Field",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873126",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "2",
+        "name": "Buffalo Bills"
+      },
+      "away": {
+        "id": "3",
+        "name": "Chicago Bears"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "Final",
+      "score": null,
+      "venue": "Highmark Stadium",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -208,611 +523,23 @@
       "watch_links": []
     },
     {
-      "id": "401873133",
-      "sport": "football",
-      "league": "NFL",
+      "id": "401892970",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
-        "id": "9",
-        "name": "Green Bay Packers"
+        "id": "1",
+        "name": "Boston Bruins"
       },
       "away": {
         "id": "15",
-        "name": "Miami Dolphins"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "score": null,
-      "venue": "Lambeau Field",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873131",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "10",
-        "name": "Tennessee Titans"
-      },
-      "away": {
-        "id": "11",
-        "name": "Indianapolis Colts"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "score": null,
-      "venue": "Nissan Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873130",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "19",
-        "name": "New York Giants"
-      },
-      "away": {
-        "id": "5",
-        "name": "Cleveland Browns"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "score": null,
-      "venue": "MetLife Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873128",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "23",
-        "name": "Pittsburgh Steelers"
-      },
-      "away": {
-        "id": "33",
-        "name": "Baltimore Ravens"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "score": null,
-      "venue": "Acrisure Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873134",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "27",
-        "name": "Tampa Bay Buccaneers"
-      },
-      "away": {
-        "id": "18",
-        "name": "New Orleans Saints"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "score": null,
-      "venue": "Raymond James Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873127",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "28",
-        "name": "Washington Commanders"
-      },
-      "away": {
-        "id": "1",
-        "name": "Atlanta Falcons"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "score": null,
-      "venue": "Northwest Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873129",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "29",
-        "name": "Carolina Panthers"
-      },
-      "away": {
-        "id": "4",
-        "name": "Cincinnati Bengals"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "score": null,
-      "venue": "Bank of America Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873132",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "34",
-        "name": "Houston Texans"
-      },
-      "away": {
-        "id": "30",
-        "name": "Jacksonville Jaguars"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 1:00 PM EST",
-      "score": null,
-      "venue": "Reliant Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873135",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "22",
-        "name": "Arizona Cardinals"
-      },
-      "away": {
-        "id": "20",
-        "name": "New York Jets"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 4:05 PM EST",
-      "score": null,
-      "venue": "State Farm Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873137",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "13",
-        "name": "Las Vegas Raiders"
-      },
-      "away": {
-        "id": "7",
-        "name": "Denver Broncos"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 4:25 PM EST",
-      "score": null,
-      "venue": "Allegiant Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873136",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "14",
-        "name": "Los Angeles Rams"
-      },
-      "away": {
-        "id": "6",
-        "name": "Dallas Cowboys"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 4:25 PM EST",
-      "score": null,
-      "venue": "SoFi Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873138",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "16",
-        "name": "Minnesota Vikings"
-      },
-      "away": {
-        "id": "8",
-        "name": "Detroit Lions"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 8:20 PM EST",
-      "score": null,
-      "venue": "U.S. Bank Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873139",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "12",
-        "name": "Kansas City Chiefs"
-      },
-      "away": {
-        "id": "17",
-        "name": "New England Patriots"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/21 - 8:15 PM EST",
-      "score": null,
-      "venue": "Arrowhead Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873124",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "24",
-        "name": "Los Angeles Chargers"
-      },
-      "away": {
-        "id": "25",
-        "name": "San Francisco 49ers"
+        "name": "Philadelphia Flyers"
       },
       "start_time": null,
       "status": "finished",
       "status_detail": "Final",
-      "score": null,
-      "venue": "SoFi Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873125",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "21",
-        "name": "Philadelphia Eagles"
-      },
-      "away": {
-        "id": "26",
-        "name": "Seattle Seahawks"
-      },
-      "start_time": null,
-      "status": "finished",
-      "status_detail": "Final",
-      "score": null,
-      "venue": "Lincoln Financial Field",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873126",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "2",
-        "name": "Buffalo Bills"
-      },
-      "away": {
-        "id": "3",
-        "name": "Chicago Bears"
-      },
-      "start_time": null,
-      "status": "finished",
-      "status_detail": "Final",
-      "score": null,
-      "venue": "Highmark Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910149",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "17",
-        "name": "Brooklyn Nets"
-      },
-      "away": {
-        "id": "27",
-        "name": "Washington Wizards"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 3:00 PM EST",
-      "score": null,
-      "venue": "Barclays Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910150",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "28",
-        "name": "Toronto Raptors"
-      },
-      "away": {
-        "id": "10",
-        "name": "Houston Rockets"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 3:30 PM EST",
-      "score": null,
-      "venue": "Scotiabank Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910151",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "29",
-        "name": "Memphis Grizzlies"
-      },
-      "away": {
-        "id": "21",
-        "name": "Phoenix Suns"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 4:00 PM EST",
-      "score": null,
-      "venue": "FedExForum",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910152",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "5",
-        "name": "Cleveland Cavaliers"
-      },
-      "away": {
-        "id": "26",
-        "name": "Utah Jazz"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 6:00 PM EST",
-      "score": null,
-      "venue": "Rocket Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910153",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "14",
-        "name": "Miami Heat"
-      },
-      "away": {
-        "id": "23",
-        "name": "Sacramento Kings"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 6:00 PM EST",
-      "score": null,
-      "venue": "Kaseya Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910154",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "1",
-        "name": "Atlanta Hawks"
-      },
-      "away": {
-        "id": "25",
-        "name": "Oklahoma City Thunder"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 7:00 PM EST",
-      "score": null,
-      "venue": "State Farm Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910155",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "3",
-        "name": "New Orleans Pelicans"
-      },
-      "away": {
-        "id": "24",
-        "name": "San Antonio Spurs"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 7:00 PM EST",
-      "score": null,
-      "venue": "Smoothie King Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910156",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "2",
-        "name": "Boston Celtics"
-      },
-      "away": {
-        "id": "8",
-        "name": "Detroit Pistons"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 8:00 PM EST",
       "score": null,
       "venue": "TD Garden",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910157",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "15",
-        "name": "Milwaukee Bucks"
-      },
-      "away": {
-        "id": "9",
-        "name": "Golden State Warriors"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 8:00 PM EST",
-      "score": null,
-      "venue": "Fiserv Forum",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910158",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "12",
-        "name": "LA Clippers"
-      },
-      "away": {
-        "id": "11",
-        "name": "Indiana Pacers"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/20 - 10:00 PM EST",
-      "score": null,
-      "venue": "Intuit Dome",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401942633",
-      "sport": "basketball",
-      "league": "WNBA",
-      "country": "",
-      "home": {
-        "id": "131935",
-        "name": "Toronto Tempo"
-      },
-      "away": {
-        "id": "16",
-        "name": "Washington Mystics"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "5/7 - 7:30 PM EDT",
-      "score": null,
-      "venue": "Coca-Cola Coliseum",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401942634",
-      "sport": "basketball",
-      "league": "WNBA",
-      "country": "",
-      "home": {
-        "id": "4",
-        "name": "Houston Comets"
-      },
-      "away": {
-        "id": "9",
-        "name": "New York Liberty"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "5/7 - 7:30 PM EDT",
-      "score": null,
-      "venue": "Toyota Center (Houston)",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401942635",
-      "sport": "basketball",
-      "league": "WNBA",
-      "country": "",
-      "home": {
-        "id": "132052",
-        "name": "Portland Fire"
-      },
-      "away": {
-        "id": "11",
-        "name": "Phoenix Mercury"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "5/7 - 10:00 PM EDT",
-      "score": null,
-      "venue": "Moda Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -1153,107 +880,275 @@
       "watch_links": []
     },
     {
-      "id": "401879204",
-      "sport": "soccer",
-      "league": "Premier League",
+      "id": "401910149",
+      "sport": "basketball",
+      "league": "NBA",
       "country": "",
       "home": {
-        "id": "359",
-        "name": "Arsenal"
+        "id": "17",
+        "name": "Brooklyn Nets"
       },
       "away": {
-        "id": "360",
-        "name": "Manchester United"
+        "id": "27",
+        "name": "Washington Wizards"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "63'",
+      "status_detail": "4:16 - 2nd",
       "score": null,
-      "venue": "Emirates Stadium",
+      "venue": "Barclays Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401882766",
-      "sport": "soccer",
-      "league": "La Liga",
+      "id": "401910150",
+      "sport": "basketball",
+      "league": "NBA",
       "country": "",
       "home": {
-        "id": "96",
-        "name": "Alavés"
+        "id": "28",
+        "name": "Toronto Raptors"
       },
       "away": {
-        "id": "3751",
-        "name": "Elche"
+        "id": "10",
+        "name": "Houston Rockets"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "22'",
+      "status_detail": "2:32 - 1st",
       "score": null,
-      "venue": "Mendizorrotza",
+      "venue": "Scotiabank Arena",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401882761",
-      "sport": "soccer",
-      "league": "La Liga",
+      "id": "401910151",
+      "sport": "basketball",
+      "league": "NBA",
       "country": "",
       "home": {
-        "id": "2922",
-        "name": "Getafe"
+        "id": "29",
+        "name": "Memphis Grizzlies"
       },
       "away": {
-        "id": "1538",
-        "name": "Levante"
+        "id": "21",
+        "name": "Phoenix Suns"
       },
       "start_time": null,
-      "status": "live",
-      "status_detail": "22'",
+      "status": "upcoming",
+      "status_detail": "12/20 - 4:00 PM EST",
       "score": null,
-      "venue": "Estadio Coliseum",
+      "venue": "FedExForum",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401884694",
-      "sport": "soccer",
-      "league": "Bundesliga",
+      "id": "401910152",
+      "sport": "basketball",
+      "league": "NBA",
       "country": "",
       "home": {
-        "id": "598",
-        "name": "1. FC Union Berlin"
+        "id": "5",
+        "name": "Cleveland Cavaliers"
       },
       "away": {
-        "id": "7911",
-        "name": "TSG Hoffenheim"
+        "id": "26",
+        "name": "Utah Jazz"
       },
       "start_time": null,
-      "status": "live",
-      "status_detail": "64'",
+      "status": "upcoming",
+      "status_detail": "12/20 - 6:00 PM EST",
       "score": null,
-      "venue": "Stadion An der Alten Försterei",
+      "venue": "Rocket Arena",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401875045",
-      "sport": "soccer",
-      "league": "Serie A",
+      "id": "401910153",
+      "sport": "basketball",
+      "league": "NBA",
       "country": "",
       "home": {
-        "id": "3263",
-        "name": "Genoa"
+        "id": "14",
+        "name": "Miami Heat"
       },
       "away": {
-        "id": "118",
-        "name": "Udinese"
+        "id": "23",
+        "name": "Sacramento Kings"
       },
       "start_time": null,
-      "status": "live",
-      "status_detail": "HT",
+      "status": "upcoming",
+      "status_detail": "12/20 - 6:00 PM EST",
       "score": null,
-      "venue": "Stadio Luigi Ferraris",
+      "venue": "Kaseya Center",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910154",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "1",
+        "name": "Atlanta Hawks"
+      },
+      "away": {
+        "id": "25",
+        "name": "Oklahoma City Thunder"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "12/20 - 7:00 PM EST",
+      "score": null,
+      "venue": "State Farm Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910155",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "3",
+        "name": "New Orleans Pelicans"
+      },
+      "away": {
+        "id": "24",
+        "name": "San Antonio Spurs"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "12/20 - 7:00 PM EST",
+      "score": null,
+      "venue": "Smoothie King Center",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910156",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "2",
+        "name": "Boston Celtics"
+      },
+      "away": {
+        "id": "8",
+        "name": "Detroit Pistons"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "12/20 - 8:00 PM EST",
+      "score": null,
+      "venue": "TD Garden",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910157",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "15",
+        "name": "Milwaukee Bucks"
+      },
+      "away": {
+        "id": "9",
+        "name": "Golden State Warriors"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "12/20 - 8:00 PM EST",
+      "score": null,
+      "venue": "Fiserv Forum",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910158",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "12",
+        "name": "LA Clippers"
+      },
+      "away": {
+        "id": "11",
+        "name": "Indiana Pacers"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "12/20 - 10:00 PM EST",
+      "score": null,
+      "venue": "Intuit Dome",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401942633",
+      "sport": "basketball",
+      "league": "WNBA",
+      "country": "",
+      "home": {
+        "id": "131935",
+        "name": "Toronto Tempo"
+      },
+      "away": {
+        "id": "16",
+        "name": "Washington Mystics"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "5/7 - 7:30 PM EDT",
+      "score": null,
+      "venue": "Coca-Cola Coliseum",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401942634",
+      "sport": "basketball",
+      "league": "WNBA",
+      "country": "",
+      "home": {
+        "id": "4",
+        "name": "Houston Comets"
+      },
+      "away": {
+        "id": "9",
+        "name": "New York Liberty"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "5/7 - 7:30 PM EDT",
+      "score": null,
+      "venue": "Toyota Center (Houston)",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401942635",
+      "sport": "basketball",
+      "league": "WNBA",
+      "country": "",
+      "home": {
+        "id": "132052",
+        "name": "Portland Fire"
+      },
+      "away": {
+        "id": "11",
+        "name": "Phoenix Mercury"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "5/7 - 10:00 PM EDT",
+      "score": null,
+      "venue": "Moda Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -1271,31 +1166,10 @@
         "name": "Real Madrid"
       },
       "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
+      "status": "live",
+      "status_detail": "HT",
       "score": null,
       "venue": "Riazor",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401884693",
-      "sport": "soccer",
-      "league": "Bundesliga",
-      "country": "",
-      "home": {
-        "id": "133",
-        "name": "Schalke 04"
-      },
-      "away": {
-        "id": "268",
-        "name": "Borussia Mönchengladbach"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Veltins Arena",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -1313,52 +1187,10 @@
         "name": "Napoli"
       },
       "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
+      "status": "live",
+      "status_detail": "58'",
       "score": null,
       "venue": "New Balance Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401875505",
-      "sport": "soccer",
-      "league": "Eredivisie",
-      "country": "",
-      "home": {
-        "id": "148",
-        "name": "PSV Eindhoven"
-      },
-      "away": {
-        "id": "2565",
-        "name": "PEC Zwolle"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Philips Stadion",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401885365",
-      "sport": "soccer",
-      "league": "Primeira Liga",
-      "country": "",
-      "home": {
-        "id": "21610",
-        "name": "Estrela"
-      },
-      "away": {
-        "id": "552",
-        "name": "Maritimo"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Estádio José Gomes",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -1376,8 +1208,8 @@
         "name": "Vitória de Guimaraes"
       },
       "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
+      "status": "live",
+      "status_detail": "32'",
       "score": null,
       "venue": "Estádio de São Miguel",
       "source": "Kiwi Sports API",
@@ -1443,6 +1275,27 @@
       "status_detail": "FT",
       "score": null,
       "venue": "Stadium of Light",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879204",
+      "sport": "soccer",
+      "league": "Premier League",
+      "country": "",
+      "home": {
+        "id": "359",
+        "name": "Arsenal"
+      },
+      "away": {
+        "id": "360",
+        "name": "Manchester United"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Emirates Stadium",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -1720,6 +1573,48 @@
       "watch_links": []
     },
     {
+      "id": "401882766",
+      "sport": "soccer",
+      "league": "La Liga",
+      "country": "",
+      "home": {
+        "id": "96",
+        "name": "Alavés"
+      },
+      "away": {
+        "id": "3751",
+        "name": "Elche"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Mendizorrotza",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401882761",
+      "sport": "soccer",
+      "league": "La Liga",
+      "country": "",
+      "home": {
+        "id": "2922",
+        "name": "Getafe"
+      },
+      "away": {
+        "id": "1538",
+        "name": "Levante"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Estadio Coliseum",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
       "id": "401884697",
       "sport": "soccer",
       "league": "Bundesliga",
@@ -1737,6 +1632,48 @@
       "status_detail": "FT",
       "score": null,
       "venue": "Europa-Park Stadion",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401884694",
+      "sport": "soccer",
+      "league": "Bundesliga",
+      "country": "",
+      "home": {
+        "id": "598",
+        "name": "1. FC Union Berlin"
+      },
+      "away": {
+        "id": "7911",
+        "name": "TSG Hoffenheim"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Stadion An der Alten Försterei",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401884693",
+      "sport": "soccer",
+      "league": "Bundesliga",
+      "country": "",
+      "home": {
+        "id": "133",
+        "name": "Schalke 04"
+      },
+      "away": {
+        "id": "268",
+        "name": "Borussia Mönchengladbach"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Veltins Arena",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -1800,6 +1737,27 @@
       "status_detail": "FT",
       "score": null,
       "venue": "Stadio Pier Luigi Penzo",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401875045",
+      "sport": "soccer",
+      "league": "Serie A",
+      "country": "",
+      "home": {
+        "id": "3263",
+        "name": "Genoa"
+      },
+      "away": {
+        "id": "118",
+        "name": "Udinese"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Stadio Luigi Ferraris",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -1951,6 +1909,27 @@
       "watch_links": []
     },
     {
+      "id": "401875505",
+      "sport": "soccer",
+      "league": "Eredivisie",
+      "country": "",
+      "home": {
+        "id": "148",
+        "name": "PSV Eindhoven"
+      },
+      "away": {
+        "id": "2565",
+        "name": "PEC Zwolle"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Philips Stadion",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
       "id": "401885361",
       "sport": "soccer",
       "league": "Primeira Liga",
@@ -1968,6 +1947,27 @@
       "status_detail": "FT",
       "score": null,
       "venue": "Estádio da Madeira",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401885365",
+      "sport": "soccer",
+      "league": "Primeira Liga",
+      "country": "",
+      "home": {
+        "id": "21610",
+        "name": "Estrela"
+      },
+      "away": {
+        "id": "552",
+        "name": "Maritimo"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Estádio José Gomes",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -2938,69 +2938,6 @@
       "watch_links": []
     },
     {
-      "id": "1561124",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1561124-1",
-        "name": "Namibia"
-      },
-      "away": {
-        "id": "1561124-2",
-        "name": "United Arab Emirates"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "NAM is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1563433",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1563433-1",
-        "name": "Sri Lanka Women"
-      },
-      "away": {
-        "id": "1563433-2",
-        "name": "Australia Women"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "SLW is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1566130",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1566130-1",
-        "name": "India Women Under-19s"
-      },
-      "away": {
-        "id": "1566130-2",
-        "name": "Sri Lanka Women Under-19s"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "SLW is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
       "id": "1564613",
       "sport": "cricket",
       "league": "Cricket",
@@ -3014,8 +2951,71 @@
         "name": "Pakistan Women"
       },
       "start_time": null,
+      "status": "live",
+      "status_detail": "PW is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1539525",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1539525-1",
+        "name": "New Zealand Women"
+      },
+      "away": {
+        "id": "1539525-2",
+        "name": "Bangladesh Women"
+      },
+      "start_time": null,
       "status": "upcoming",
-      "status_detail": "West Indies Women v Pakistan Women",
+      "status_detail": "New Zealand Women v Bangladesh Women",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1561126",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1561126-1",
+        "name": "Nepal"
+      },
+      "away": {
+        "id": "1561126-2",
+        "name": "Kuwait"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Nepal v Kuwait",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1561127",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1561127-1",
+        "name": "Canada"
+      },
+      "away": {
+        "id": "1561127-2",
+        "name": "Uganda"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Canada v Uganda",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T17:53:14.965902+00:00",
+  "updated_at": "2026-12-20T21:03:00.750750+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 10,
+  "count": 13,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,107 +19,212 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401879204",
-      "sport": "soccer",
-      "league": "Premier League",
+      "id": "401873131",
+      "sport": "football",
+      "league": "NFL",
       "country": "",
       "home": {
-        "id": "359",
-        "name": "Arsenal"
+        "id": "10",
+        "name": "Tennessee Titans"
       },
       "away": {
-        "id": "360",
-        "name": "Manchester United"
+        "id": "11",
+        "name": "Indianapolis Colts"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "63'",
+      "status_detail": "1:28 - 4th",
       "score": null,
-      "venue": "Emirates Stadium",
+      "venue": "Nissan Stadium",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401882766",
+      "id": "401873128",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "23",
+        "name": "Pittsburgh Steelers"
+      },
+      "away": {
+        "id": "33",
+        "name": "Baltimore Ravens"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "0:24 - 4th",
+      "score": null,
+      "venue": "Acrisure Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873134",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "27",
+        "name": "Tampa Bay Buccaneers"
+      },
+      "away": {
+        "id": "18",
+        "name": "New Orleans Saints"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "2:00 - 4th",
+      "score": null,
+      "venue": "Raymond James Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873129",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "29",
+        "name": "Carolina Panthers"
+      },
+      "away": {
+        "id": "4",
+        "name": "Cincinnati Bengals"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "2:21 - 4th",
+      "score": null,
+      "venue": "Bank of America Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873132",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "34",
+        "name": "Houston Texans"
+      },
+      "away": {
+        "id": "30",
+        "name": "Jacksonville Jaguars"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "3:23 - 4th",
+      "score": null,
+      "venue": "Reliant Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910149",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "17",
+        "name": "Brooklyn Nets"
+      },
+      "away": {
+        "id": "27",
+        "name": "Washington Wizards"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "4:16 - 2nd",
+      "score": null,
+      "venue": "Barclays Center",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910150",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "28",
+        "name": "Toronto Raptors"
+      },
+      "away": {
+        "id": "10",
+        "name": "Houston Rockets"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "2:32 - 1st",
+      "score": null,
+      "venue": "Scotiabank Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401882763",
       "sport": "soccer",
       "league": "La Liga",
       "country": "",
       "home": {
-        "id": "96",
-        "name": "Alavés"
+        "id": "90",
+        "name": "Deportivo"
       },
       "away": {
-        "id": "3751",
-        "name": "Elche"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "22'",
-      "score": null,
-      "venue": "Mendizorrotza",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401882761",
-      "sport": "soccer",
-      "league": "La Liga",
-      "country": "",
-      "home": {
-        "id": "2922",
-        "name": "Getafe"
-      },
-      "away": {
-        "id": "1538",
-        "name": "Levante"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "22'",
-      "score": null,
-      "venue": "Estadio Coliseum",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401884694",
-      "sport": "soccer",
-      "league": "Bundesliga",
-      "country": "",
-      "home": {
-        "id": "598",
-        "name": "1. FC Union Berlin"
-      },
-      "away": {
-        "id": "7911",
-        "name": "TSG Hoffenheim"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "64'",
-      "score": null,
-      "venue": "Stadion An der Alten Försterei",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401875045",
-      "sport": "soccer",
-      "league": "Serie A",
-      "country": "",
-      "home": {
-        "id": "3263",
-        "name": "Genoa"
-      },
-      "away": {
-        "id": "118",
-        "name": "Udinese"
+        "id": "86",
+        "name": "Real Madrid"
       },
       "start_time": null,
       "status": "live",
       "status_detail": "HT",
       "score": null,
-      "venue": "Stadio Luigi Ferraris",
+      "venue": "Riazor",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401874777",
+      "sport": "soccer",
+      "league": "Serie A",
+      "country": "",
+      "home": {
+        "id": "105",
+        "name": "Atalanta"
+      },
+      "away": {
+        "id": "114",
+        "name": "Napoli"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "58'",
+      "score": null,
+      "venue": "New Balance Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401885359",
+      "sport": "soccer",
+      "league": "Primeira Liga",
+      "country": "",
+      "home": {
+        "id": "12215",
+        "name": "Santa Clara"
+      },
+      "away": {
+        "id": "5309",
+        "name": "Vitória de Guimaraes"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "32'",
+      "score": null,
+      "venue": "Estádio de São Miguel",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -166,63 +271,21 @@
       "watch_links": []
     },
     {
-      "id": "1561124",
+      "id": "1564613",
       "sport": "cricket",
       "league": "Cricket",
       "country": "",
       "home": {
-        "id": "1561124-1",
-        "name": "Namibia"
+        "id": "1564613-1",
+        "name": "West Indies Women"
       },
       "away": {
-        "id": "1561124-2",
-        "name": "United Arab Emirates"
+        "id": "1564613-2",
+        "name": "Pakistan Women"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "NAM is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1563433",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1563433-1",
-        "name": "Sri Lanka Women"
-      },
-      "away": {
-        "id": "1563433-2",
-        "name": "Australia Women"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "SLW is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1566130",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1566130-1",
-        "name": "India Women Under-19s"
-      },
-      "away": {
-        "id": "1566130-2",
-        "name": "Sri Lanka Women Under-19s"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "SLW is batting",
+      "status_detail": "PW is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
