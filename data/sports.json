@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T22:26:07.414396+00:00",
+  "updated_at": "2026-12-20T01:17:16.747484+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 136,
+  "count": 135,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -18,27 +18,6 @@
   "fetch_errors": [],
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
-    {
-      "id": "401873125",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "21",
-        "name": "Philadelphia Eagles"
-      },
-      "away": {
-        "id": "26",
-        "name": "Seattle Seahawks"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "1:03 - 1st",
-      "score": null,
-      "venue": "Lincoln Financial Field",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
     {
       "id": "401873126",
       "sport": "football",
@@ -334,6 +313,27 @@
       "watch_links": []
     },
     {
+      "id": "401873125",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "21",
+        "name": "Philadelphia Eagles"
+      },
+      "away": {
+        "id": "26",
+        "name": "Seattle Seahawks"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "Final",
+      "score": null,
+      "venue": "Lincoln Financial Field",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
       "id": "401873124",
       "sport": "football",
       "league": "NFL",
@@ -355,195 +355,6 @@
       "watch_links": []
     },
     {
-      "id": "401892963",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "6",
-        "name": "Edmonton Oilers"
-      },
-      "away": {
-        "id": "129764",
-        "name": "Utah Mammoth"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "End of 2nd",
-      "score": null,
-      "venue": "Rogers Place",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892964",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "21",
-        "name": "Toronto Maple Leafs"
-      },
-      "away": {
-        "id": "20",
-        "name": "Tampa Bay Lightning"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/19 - 7:00 PM EST",
-      "score": null,
-      "venue": "Scotiabank Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892965",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "23",
-        "name": "Washington Capitals"
-      },
-      "away": {
-        "id": "19",
-        "name": "St. Louis Blues"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/19 - 7:00 PM EST",
-      "score": null,
-      "venue": "Capital One Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892966",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "29",
-        "name": "Columbus Blue Jackets"
-      },
-      "away": {
-        "id": "8",
-        "name": "Los Angeles Kings"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/19 - 7:00 PM EST",
-      "score": null,
-      "venue": "Nationwide Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892967",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "30",
-        "name": "Minnesota Wild"
-      },
-      "away": {
-        "id": "10",
-        "name": "Montreal Canadiens"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/19 - 7:00 PM EST",
-      "score": null,
-      "venue": "Grand Casino Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892968",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "28",
-        "name": "Winnipeg Jets"
-      },
-      "away": {
-        "id": "9",
-        "name": "Dallas Stars"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/19 - 7:00 PM EST",
-      "score": null,
-      "venue": "Canada Life Centre",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892969",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "22",
-        "name": "Vancouver Canucks"
-      },
-      "away": {
-        "id": "18",
-        "name": "San Jose Sharks"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/19 - 10:00 PM EST",
-      "score": null,
-      "venue": "Rogers Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892961",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "11",
-        "name": "New Jersey Devils"
-      },
-      "away": {
-        "id": "1",
-        "name": "Boston Bruins"
-      },
-      "start_time": null,
-      "status": "finished",
-      "status_detail": "Final",
-      "score": null,
-      "venue": "Prudential Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401892962",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "26",
-        "name": "Florida Panthers"
-      },
-      "away": {
-        "id": "3",
-        "name": "Calgary Flames"
-      },
-      "start_time": null,
-      "status": "finished",
-      "status_detail": "Final",
-      "score": null,
-      "venue": "Amerant Bank Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
       "id": "401910145",
       "sport": "basketball",
       "league": "NBA",
@@ -557,8 +368,8 @@
         "name": "Portland Trail Blazers"
       },
       "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/19 - 6:00 PM EST",
+      "status": "live",
+      "status_detail": "12.0 - 4th",
       "score": null,
       "venue": "Spectrum Center",
       "source": "Kiwi Sports API",
@@ -578,8 +389,8 @@
         "name": "Orlando Magic"
       },
       "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/19 - 7:00 PM EST",
+      "status": "live",
+      "status_detail": "Halftime",
       "score": null,
       "venue": "State Farm Arena",
       "source": "Kiwi Sports API",
@@ -599,8 +410,8 @@
         "name": "Chicago Bulls"
       },
       "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/19 - 8:00 PM EST",
+      "status": "live",
+      "status_detail": "9:20 - 1st",
       "score": null,
       "venue": "American Airlines Center",
       "source": "Kiwi Sports API",
@@ -687,6 +498,195 @@
       "status_detail": "5/7 - 10:00 PM EDT",
       "score": null,
       "venue": "Moda Center",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401892964",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "21",
+        "name": "Toronto Maple Leafs"
+      },
+      "away": {
+        "id": "20",
+        "name": "Tampa Bay Lightning"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "17:28 - 2nd",
+      "score": null,
+      "venue": "Scotiabank Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401892965",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "23",
+        "name": "Washington Capitals"
+      },
+      "away": {
+        "id": "19",
+        "name": "St. Louis Blues"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "12:59 - 2nd",
+      "score": null,
+      "venue": "Capital One Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401892966",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "29",
+        "name": "Columbus Blue Jackets"
+      },
+      "away": {
+        "id": "8",
+        "name": "Los Angeles Kings"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "14:26 - 2nd",
+      "score": null,
+      "venue": "Nationwide Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401892967",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "30",
+        "name": "Minnesota Wild"
+      },
+      "away": {
+        "id": "10",
+        "name": "Montreal Canadiens"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "15:23 - 2nd",
+      "score": null,
+      "venue": "Grand Casino Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401892968",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "28",
+        "name": "Winnipeg Jets"
+      },
+      "away": {
+        "id": "9",
+        "name": "Dallas Stars"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "16:22 - 2nd",
+      "score": null,
+      "venue": "Canada Life Centre",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401892969",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "22",
+        "name": "Vancouver Canucks"
+      },
+      "away": {
+        "id": "18",
+        "name": "San Jose Sharks"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "12/19 - 10:00 PM EST",
+      "score": null,
+      "venue": "Rogers Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401892961",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "11",
+        "name": "New Jersey Devils"
+      },
+      "away": {
+        "id": "1",
+        "name": "Boston Bruins"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "Final",
+      "score": null,
+      "venue": "Prudential Center",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401892962",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "26",
+        "name": "Florida Panthers"
+      },
+      "away": {
+        "id": "3",
+        "name": "Calgary Flames"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "Final",
+      "score": null,
+      "venue": "Amerant Bank Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401892963",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "6",
+        "name": "Edmonton Oilers"
+      },
+      "away": {
+        "id": "129764",
+        "name": "Utah Mammoth"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "Final/OT",
+      "score": null,
+      "venue": "Rogers Place",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -1023,27 +1023,6 @@
       "status_detail": "2/19 - 6:05 PM EST",
       "score": null,
       "venue": "Lee Health Sports Complex",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401885364",
-      "sport": "soccer",
-      "league": "Primeira Liga",
-      "country": "",
-      "home": {
-        "id": "15784",
-        "name": "Arouca"
-      },
-      "away": {
-        "id": "21581",
-        "name": "Casa Pia"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "90'+1'",
-      "score": null,
-      "venue": "Estádio Municipal de Arouca",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -1779,6 +1758,27 @@
       "status_detail": "FT",
       "score": null,
       "venue": "Complexo Desportivo FC Alverca",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401885364",
+      "sport": "soccer",
+      "league": "Primeira Liga",
+      "country": "",
+      "home": {
+        "id": "15784",
+        "name": "Arouca"
+      },
+      "away": {
+        "id": "21581",
+        "name": "Casa Pia"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Estádio Municipal de Arouca",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -2785,27 +2785,6 @@
       "start_time": null,
       "status": "live",
       "status_detail": "SA is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1543894",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1543894-1",
-        "name": "South Africa Women"
-      },
-      "away": {
-        "id": "1543894-2",
-        "name": "India Women"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "SAW is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
