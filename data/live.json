@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T13:01:40.590888+00:00",
+  "updated_at": "2026-12-20T17:53:14.965902+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 8,
+  "count": 10,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,65 +19,107 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401874836",
+      "id": "401879204",
+      "sport": "soccer",
+      "league": "Premier League",
+      "country": "",
+      "home": {
+        "id": "359",
+        "name": "Arsenal"
+      },
+      "away": {
+        "id": "360",
+        "name": "Manchester United"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "63'",
+      "score": null,
+      "venue": "Emirates Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401882766",
+      "sport": "soccer",
+      "league": "La Liga",
+      "country": "",
+      "home": {
+        "id": "96",
+        "name": "Alavés"
+      },
+      "away": {
+        "id": "3751",
+        "name": "Elche"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "22'",
+      "score": null,
+      "venue": "Mendizorrotza",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401882761",
+      "sport": "soccer",
+      "league": "La Liga",
+      "country": "",
+      "home": {
+        "id": "2922",
+        "name": "Getafe"
+      },
+      "away": {
+        "id": "1538",
+        "name": "Levante"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "22'",
+      "score": null,
+      "venue": "Estadio Coliseum",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401884694",
+      "sport": "soccer",
+      "league": "Bundesliga",
+      "country": "",
+      "home": {
+        "id": "598",
+        "name": "1. FC Union Berlin"
+      },
+      "away": {
+        "id": "7911",
+        "name": "TSG Hoffenheim"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "64'",
+      "score": null,
+      "venue": "Stadion An der Alten Försterei",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401875045",
       "sport": "soccer",
       "league": "Serie A",
       "country": "",
       "home": {
-        "id": "109",
-        "name": "Fiorentina"
+        "id": "3263",
+        "name": "Genoa"
       },
       "away": {
-        "id": "107",
-        "name": "Bologna"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "68'",
-      "score": null,
-      "venue": "Stadio Artemio Franchi",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401875506",
-      "sport": "soccer",
-      "league": "Eredivisie",
-      "country": "",
-      "home": {
-        "id": "147",
-        "name": "NEC Nijmegen"
-      },
-      "away": {
-        "id": "2726",
-        "name": "ADO Den Haag"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "87'",
-      "score": null,
-      "venue": "Goffertstadion",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401878308",
-      "sport": "soccer",
-      "league": "Scottish Premiership",
-      "country": "",
-      "home": {
-        "id": "263",
-        "name": "Aberdeen"
-      },
-      "away": {
-        "id": "256",
-        "name": "Celtic"
+        "id": "118",
+        "name": "Udinese"
       },
       "start_time": null,
       "status": "live",
       "status_detail": "HT",
       "score": null,
-      "venue": "Pittodrie Stadium",
+      "venue": "Stadio Luigi Ferraris",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
