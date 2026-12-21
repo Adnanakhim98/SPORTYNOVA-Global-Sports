@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T06:49:48.697548+00:00",
+  "updated_at": "2026-12-21T16:35:18.323223+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 6,
+  "count": 3,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -18,69 +18,6 @@
   "fetch_errors": [],
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
-    {
-      "id": "1528712",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1528712-1",
-        "name": "Australia"
-      },
-      "away": {
-        "id": "1528712-2",
-        "name": "New Zealand"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "AUS is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1564613",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1564613-1",
-        "name": "West Indies Women"
-      },
-      "away": {
-        "id": "1564613-2",
-        "name": "Pakistan Women"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "WIW is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1539525",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1539525-1",
-        "name": "New Zealand Women"
-      },
-      "away": {
-        "id": "1539525-2",
-        "name": "Bangladesh Women"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "NZW is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
     {
       "id": "1561126",
       "sport": "cricket",
@@ -117,7 +54,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "CAN is batting",
+      "status_detail": "UGA is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
@@ -138,7 +75,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "J&K is batting",
+      "status_detail": "H( is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
