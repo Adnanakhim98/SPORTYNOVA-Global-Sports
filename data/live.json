@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:03:00.750750+00:00",
+  "updated_at": "2026-12-21T00:34:37.752242+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
   "count": 13,
   "sports_requested": [
@@ -19,212 +19,212 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401873131",
-      "sport": "football",
-      "league": "NFL",
+      "id": "401892971",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
-        "id": "10",
-        "name": "Tennessee Titans"
+        "id": "5",
+        "name": "Detroit Red Wings"
       },
       "away": {
-        "id": "11",
-        "name": "Indianapolis Colts"
+        "id": "20",
+        "name": "Tampa Bay Lightning"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "1:28 - 4th",
+      "status_detail": "3:27 - 3rd",
       "score": null,
-      "venue": "Nissan Stadium",
+      "venue": "Little Caesars Arena",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401873128",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "23",
-        "name": "Pittsburgh Steelers"
-      },
-      "away": {
-        "id": "33",
-        "name": "Baltimore Ravens"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "0:24 - 4th",
-      "score": null,
-      "venue": "Acrisure Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873134",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "27",
-        "name": "Tampa Bay Buccaneers"
-      },
-      "away": {
-        "id": "18",
-        "name": "New Orleans Saints"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "2:00 - 4th",
-      "score": null,
-      "venue": "Raymond James Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873129",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "29",
-        "name": "Carolina Panthers"
-      },
-      "away": {
-        "id": "4",
-        "name": "Cincinnati Bengals"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "2:21 - 4th",
-      "score": null,
-      "venue": "Bank of America Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873132",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "34",
-        "name": "Houston Texans"
-      },
-      "away": {
-        "id": "30",
-        "name": "Jacksonville Jaguars"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "3:23 - 4th",
-      "score": null,
-      "venue": "Reliant Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910149",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "17",
-        "name": "Brooklyn Nets"
-      },
-      "away": {
-        "id": "27",
-        "name": "Washington Wizards"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "4:16 - 2nd",
-      "score": null,
-      "venue": "Barclays Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910150",
-      "sport": "basketball",
-      "league": "NBA",
+      "id": "401892973",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
         "id": "28",
-        "name": "Toronto Raptors"
+        "name": "Winnipeg Jets"
       },
       "away": {
-        "id": "10",
-        "name": "Houston Rockets"
+        "id": "9",
+        "name": "Dallas Stars"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "2:32 - 1st",
+      "status_detail": "2:55 - 3rd",
       "score": null,
-      "venue": "Scotiabank Arena",
+      "venue": "Canada Life Centre",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401882763",
-      "sport": "soccer",
-      "league": "La Liga",
+      "id": "401892972",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
-        "id": "90",
-        "name": "Deportivo"
+        "id": "2",
+        "name": "Buffalo Sabres"
       },
       "away": {
-        "id": "86",
-        "name": "Real Madrid"
+        "id": "8",
+        "name": "Los Angeles Kings"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "HT",
+      "status_detail": "6:09 - 2nd",
       "score": null,
-      "venue": "Riazor",
+      "venue": "KeyBank Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401874777",
-      "sport": "soccer",
-      "league": "Serie A",
+      "id": "401892974",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
-        "id": "105",
-        "name": "Atalanta"
+        "id": "11",
+        "name": "New Jersey Devils"
       },
       "away": {
-        "id": "114",
-        "name": "Napoli"
+        "id": "27",
+        "name": "Nashville Predators"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "58'",
+      "status_detail": "6:27 - 1st",
       "score": null,
-      "venue": "New Balance Arena",
+      "venue": "Prudential Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401885359",
-      "sport": "soccer",
-      "league": "Primeira Liga",
+      "id": "401892975",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
-        "id": "12215",
-        "name": "Santa Clara"
+        "id": "12",
+        "name": "New York Islanders"
       },
       "away": {
-        "id": "5309",
-        "name": "Vitória de Guimaraes"
+        "id": "13",
+        "name": "New York Rangers"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "32'",
+      "status_detail": "5:17 - 1st",
       "score": null,
-      "venue": "Estádio de São Miguel",
+      "venue": "UBS Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401892976",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "6",
+        "name": "Edmonton Oilers"
+      },
+      "away": {
+        "id": "25",
+        "name": "Anaheim Ducks"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "5:48 - 1st",
+      "score": null,
+      "venue": "Rogers Place",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910152",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "5",
+        "name": "Cleveland Cavaliers"
+      },
+      "away": {
+        "id": "26",
+        "name": "Utah Jazz"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "7:17 - 3rd",
+      "score": null,
+      "venue": "Rocket Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910153",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "14",
+        "name": "Miami Heat"
+      },
+      "away": {
+        "id": "23",
+        "name": "Sacramento Kings"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "5:34 - 3rd",
+      "score": null,
+      "venue": "Kaseya Center",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910154",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "1",
+        "name": "Atlanta Hawks"
+      },
+      "away": {
+        "id": "25",
+        "name": "Oklahoma City Thunder"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "End of 1st",
+      "score": null,
+      "venue": "State Farm Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910155",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "3",
+        "name": "New Orleans Pelicans"
+      },
+      "away": {
+        "id": "24",
+        "name": "San Antonio Spurs"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "2:10 - 1st",
+      "score": null,
+      "venue": "Smoothie King Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -250,27 +250,6 @@
       "watch_links": []
     },
     {
-      "id": "1525671",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1525671-1",
-        "name": "South Africa"
-      },
-      "away": {
-        "id": "1525671-2",
-        "name": "England"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "SA is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
       "id": "1564613",
       "sport": "cricket",
       "league": "Cricket",
@@ -285,7 +264,28 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "PW is batting",
+      "status_detail": "WIW is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1539525",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1539525-1",
+        "name": "New Zealand Women"
+      },
+      "away": {
+        "id": "1539525-2",
+        "name": "Bangladesh Women"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "BW is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
