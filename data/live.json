@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T16:35:18.323223+00:00",
+  "updated_at": "2026-12-21T23:26:05.222198+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 3,
+  "count": 0,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -17,69 +17,5 @@
   ],
   "fetch_errors": [],
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
-  "matches": [
-    {
-      "id": "1561126",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1561126-1",
-        "name": "Nepal"
-      },
-      "away": {
-        "id": "1561126-2",
-        "name": "Kuwait"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "KUW is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1561127",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1561127-1",
-        "name": "Canada"
-      },
-      "away": {
-        "id": "1561127-2",
-        "name": "Uganda"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "UGA is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1546861",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1546861-1",
-        "name": "Jammu & Kashmir"
-      },
-      "away": {
-        "id": "1546861-2",
-        "name": "Hyderabad (India)"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "H( is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    }
-  ]
+  "matches": []
 }

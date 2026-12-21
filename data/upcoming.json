@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T16:35:18.323223+00:00",
+  "updated_at": "2026-12-21T23:26:05.222198+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 39,
+  "count": 36,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -292,27 +292,6 @@
       "watch_links": []
     },
     {
-      "id": "401892978",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "21",
-        "name": "Toronto Maple Leafs"
-      },
-      "away": {
-        "id": "23",
-        "name": "Washington Capitals"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/21 - 2:00 PM EST",
-      "score": null,
-      "venue": "Scotiabank Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
       "id": "401892979",
       "sport": "hockey",
       "league": "NHL",
@@ -414,90 +393,6 @@
       "status_detail": "12/21 - 8:15 PM EST",
       "score": null,
       "venue": "Arrowhead Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879202",
-      "sport": "soccer",
-      "league": "Premier League",
-      "country": "",
-      "home": {
-        "id": "363",
-        "name": "Chelsea"
-      },
-      "away": {
-        "id": "362",
-        "name": "Aston Villa"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Stamford Bridge",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401882765",
-      "sport": "soccer",
-      "league": "La Liga",
-      "country": "",
-      "home": {
-        "id": "93",
-        "name": "Athletic Club"
-      },
-      "away": {
-        "id": "244",
-        "name": "Real Betis"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "San Mamés",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401885360",
-      "sport": "soccer",
-      "league": "Primeira Liga",
-      "country": "",
-      "home": {
-        "id": "3822",
-        "name": "Rio Ave"
-      },
-      "away": {
-        "id": "1929",
-        "name": "Benfica"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Estádio do Rio Ave",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401885362",
-      "sport": "soccer",
-      "league": "Primeira Liga",
-      "country": "",
-      "home": {
-        "id": "12698",
-        "name": "FC Famalicao"
-      },
-      "away": {
-        "id": "437",
-        "name": "FC Porto"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Estádio Municipal 22 de Junho",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -834,6 +729,48 @@
       "status_detail": "2/19 - 6:05 PM EST",
       "score": null,
       "venue": "Lee Health Sports Complex",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1543895",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1543895-1",
+        "name": "South Africa Women"
+      },
+      "away": {
+        "id": "1543895-2",
+        "name": "India Women"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "South Africa Women v India Women",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1529238",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1529238-1",
+        "name": "India"
+      },
+      "away": {
+        "id": "1529238-2",
+        "name": "Sri Lanka"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "India v Sri Lanka",
+      "score": null,
+      "venue": "",
       "source": "Kiwi Sports API",
       "watch_links": []
     }
