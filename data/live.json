@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T11:56:08.657737+00:00",
+  "updated_at": "2026-12-22T18:46:37.750368+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 0,
+  "count": 3,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -17,5 +17,69 @@
   ],
   "fetch_errors": [],
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
-  "matches": []
+  "matches": [
+    {
+      "id": "401885363",
+      "sport": "soccer",
+      "league": "Primeira Liga",
+      "country": "",
+      "home": {
+        "id": "2994",
+        "name": "Braga"
+      },
+      "away": {
+        "id": "21607",
+        "name": "Académico de Viseu"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "3'",
+      "score": null,
+      "venue": "Estádio Municipal de Braga",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1543895",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1543895-1",
+        "name": "South Africa Women"
+      },
+      "away": {
+        "id": "1543895-2",
+        "name": "India Women"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "SAW is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1529238",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1529238-1",
+        "name": "India"
+      },
+      "away": {
+        "id": "1529238-2",
+        "name": "Sri Lanka"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "IND is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    }
+  ]
 }
