@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T23:39:05.495238+00:00",
+  "updated_at": "2026-12-23T04:41:17.153244+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 2,
+  "count": 4,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,23 +19,65 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "1543895",
-      "sport": "cricket",
-      "league": "Cricket",
+      "id": "401910171",
+      "sport": "basketball",
+      "league": "NBA",
       "country": "",
       "home": {
-        "id": "1543895-1",
-        "name": "South Africa Women"
+        "id": "9",
+        "name": "Golden State Warriors"
       },
       "away": {
-        "id": "1543895-2",
-        "name": "India Women"
+        "id": "6",
+        "name": "Dallas Mavericks"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "SAW is batting",
+      "status_detail": "1:48 - 2nd",
       "score": null,
-      "venue": "",
+      "venue": "Chase Center",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401892993",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "25",
+        "name": "Anaheim Ducks"
+      },
+      "away": {
+        "id": "37",
+        "name": "Vegas Golden Knights"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "17:23 - 3rd",
+      "score": null,
+      "venue": "Honda Center",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401892992",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "124292",
+        "name": "Seattle Kraken"
+      },
+      "away": {
+        "id": "18",
+        "name": "San Jose Sharks"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "20:00 - 3rd",
+      "score": null,
+      "venue": "Climate Pledge Arena",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -54,7 +96,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "BW is batting",
+      "status_detail": "NZW is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
