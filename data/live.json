@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:17:29.767306+00:00",
+  "updated_at": "2026-12-25T23:07:36.639582+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
   "count": 2,
   "sports_requested": [
@@ -19,44 +19,44 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401873141",
+      "id": "401873142",
       "sport": "football",
       "league": "NFL",
       "country": "",
       "home": {
-        "id": "3",
-        "name": "Chicago Bears"
+        "id": "7",
+        "name": "Denver Broncos"
       },
       "away": {
-        "id": "9",
-        "name": "Green Bay Packers"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "7:56 - 1st",
-      "score": null,
-      "venue": "Soldier Field",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401909097",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "18",
-        "name": "New York Knicks"
-      },
-      "away": {
-        "id": "24",
-        "name": "San Antonio Spurs"
+        "id": "2",
+        "name": "Buffalo Bills"
       },
       "start_time": null,
       "status": "live",
       "status_detail": "Halftime",
       "score": null,
-      "venue": "Madison Square Garden",
+      "venue": "Empower Field at Mile High",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401909099",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "13",
+        "name": "Los Angeles Lakers"
+      },
+      "away": {
+        "id": "20",
+        "name": "Philadelphia 76ers"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "5:55 - 2nd",
+      "score": null,
+      "venue": "crypto.com Arena",
       "source": "Kiwi Sports API",
       "watch_links": []
     }
