@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T11:55:11.737610+00:00",
+  "updated_at": "2026-12-25T18:17:29.767306+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 0,
+  "count": 2,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -17,5 +17,48 @@
   ],
   "fetch_errors": [],
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
-  "matches": []
+  "matches": [
+    {
+      "id": "401873141",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "3",
+        "name": "Chicago Bears"
+      },
+      "away": {
+        "id": "9",
+        "name": "Green Bay Packers"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "7:56 - 1st",
+      "score": null,
+      "venue": "Soldier Field",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401909097",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "18",
+        "name": "New York Knicks"
+      },
+      "away": {
+        "id": "24",
+        "name": "San Antonio Spurs"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "Halftime",
+      "score": null,
+      "venue": "Madison Square Garden",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    }
+  ]
 }
