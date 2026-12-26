@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T23:07:36.639582+00:00",
+  "updated_at": "2026-12-26T03:14:20.955334+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 2,
+  "count": 3,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,44 +19,65 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401873142",
+      "id": "401873143",
       "sport": "football",
       "league": "NFL",
       "country": "",
       "home": {
-        "id": "7",
-        "name": "Denver Broncos"
+        "id": "26",
+        "name": "Seattle Seahawks"
       },
       "away": {
-        "id": "2",
-        "name": "Buffalo Bills"
+        "id": "14",
+        "name": "Los Angeles Rams"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "Halftime",
+      "status_detail": "6:34 - 3rd",
       "score": null,
-      "venue": "Empower Field at Mile High",
+      "venue": "Lumen Field",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401909099",
+      "id": "401909100",
       "sport": "basketball",
       "league": "NBA",
       "country": "",
       "home": {
-        "id": "13",
-        "name": "Los Angeles Lakers"
+        "id": "16",
+        "name": "Minnesota Timberwolves"
       },
       "away": {
-        "id": "20",
-        "name": "Philadelphia 76ers"
+        "id": "25",
+        "name": "Oklahoma City Thunder"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "5:55 - 2nd",
+      "status_detail": "5:21 - 4th",
       "score": null,
-      "venue": "crypto.com Arena",
+      "venue": "Target Center",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1528713",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1528713-1",
+        "name": "Australia"
+      },
+      "away": {
+        "id": "1528713-2",
+        "name": "New Zealand"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "AUS is batting",
+      "score": null,
+      "venue": "",
       "source": "Kiwi Sports API",
       "watch_links": []
     }
