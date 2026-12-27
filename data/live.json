@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T18:41:49.171430+00:00",
+  "updated_at": "2026-12-27T22:45:48.552028+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 9,
+  "count": 6,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,128 +19,86 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401873146",
+      "id": "401873152",
       "sport": "football",
       "league": "NFL",
       "country": "",
       "home": {
-        "id": "1",
-        "name": "Atlanta Falcons"
+        "id": "13",
+        "name": "Las Vegas Raiders"
       },
       "away": {
-        "id": "27",
-        "name": "Tampa Bay Buccaneers"
+        "id": "10",
+        "name": "Tennessee Titans"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "11:05 - 2nd",
+      "status_detail": "11:35 - 3rd",
       "score": null,
-      "venue": "Mercedes-Benz Stadium",
+      "venue": "Allegiant Stadium",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401873150",
+      "id": "401873153",
       "sport": "football",
       "league": "NFL",
       "country": "",
       "home": {
-        "id": "15",
-        "name": "Miami Dolphins"
+        "id": "12",
+        "name": "Kansas City Chiefs"
       },
       "away": {
-        "id": "24",
-        "name": "Los Angeles Chargers"
+        "id": "25",
+        "name": "San Francisco 49ers"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "13:32 - 2nd",
+      "status_detail": "Halftime",
       "score": null,
-      "venue": "Hard Rock Stadium",
+      "venue": "Arrowhead Stadium",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401873148",
-      "sport": "football",
-      "league": "NFL",
+      "id": "401893007",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
-        "id": "18",
-        "name": "New Orleans Saints"
+        "id": "19",
+        "name": "St. Louis Blues"
       },
       "away": {
-        "id": "22",
-        "name": "Arizona Cardinals"
+        "id": "13",
+        "name": "New York Rangers"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "2:58 - 1st",
+      "status_detail": "End of 1st",
       "score": null,
-      "venue": "Caesars Superdome",
+      "venue": "Enterprise Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401873151",
-      "sport": "football",
-      "league": "NFL",
+      "id": "401910195",
+      "sport": "basketball",
+      "league": "NBA",
       "country": "",
       "home": {
-        "id": "20",
-        "name": "New York Jets"
+        "id": "10",
+        "name": "Houston Rockets"
       },
       "away": {
-        "id": "17",
-        "name": "New England Patriots"
+        "id": "25",
+        "name": "Oklahoma City Thunder"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "12:19 - 2nd",
+      "status_detail": "4:16 - 4th",
       "score": null,
-      "venue": "MetLife Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873144",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "23",
-        "name": "Pittsburgh Steelers"
-      },
-      "away": {
-        "id": "29",
-        "name": "Carolina Panthers"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "1:20 - 1st",
-      "score": null,
-      "venue": "Acrisure Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401873149",
-      "sport": "football",
-      "league": "NFL",
-      "country": "",
-      "home": {
-        "id": "33",
-        "name": "Baltimore Ravens"
-      },
-      "away": {
-        "id": "5",
-        "name": "Cleveland Browns"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "15:00 - 2nd",
-      "score": null,
-      "venue": "M&T Bank Stadium",
+      "venue": "Toyota Center (Houston)",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -181,27 +139,6 @@
       "start_time": null,
       "status": "live",
       "status_detail": "SA is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1529240",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1529240-1",
-        "name": "India"
-      },
-      "away": {
-        "id": "1529240-2",
-        "name": "Sri Lanka"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "SL is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
