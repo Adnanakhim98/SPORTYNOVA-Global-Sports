@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T13:48:12.926434+00:00",
+  "updated_at": "2026-12-27T18:41:49.171430+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 5,
+  "count": 9,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,23 +19,128 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401878299",
-      "sport": "soccer",
-      "league": "Scottish Premiership",
+      "id": "401873146",
+      "sport": "football",
+      "league": "NFL",
       "country": "",
       "home": {
-        "id": "262",
-        "name": "Heart of Midlothian"
+        "id": "1",
+        "name": "Atlanta Falcons"
       },
       "away": {
-        "id": "258",
-        "name": "Hibernian"
+        "id": "27",
+        "name": "Tampa Bay Buccaneers"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "87'",
+      "status_detail": "11:05 - 2nd",
       "score": null,
-      "venue": "Tynecastle Park",
+      "venue": "Mercedes-Benz Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873150",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "15",
+        "name": "Miami Dolphins"
+      },
+      "away": {
+        "id": "24",
+        "name": "Los Angeles Chargers"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "13:32 - 2nd",
+      "score": null,
+      "venue": "Hard Rock Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873148",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "18",
+        "name": "New Orleans Saints"
+      },
+      "away": {
+        "id": "22",
+        "name": "Arizona Cardinals"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "2:58 - 1st",
+      "score": null,
+      "venue": "Caesars Superdome",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873151",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "20",
+        "name": "New York Jets"
+      },
+      "away": {
+        "id": "17",
+        "name": "New England Patriots"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "12:19 - 2nd",
+      "score": null,
+      "venue": "MetLife Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873144",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "23",
+        "name": "Pittsburgh Steelers"
+      },
+      "away": {
+        "id": "29",
+        "name": "Carolina Panthers"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "1:20 - 1st",
+      "score": null,
+      "venue": "Acrisure Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873149",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "33",
+        "name": "Baltimore Ravens"
+      },
+      "away": {
+        "id": "5",
+        "name": "Cleveland Browns"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "15:00 - 2nd",
+      "score": null,
+      "venue": "M&T Bank Stadium",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -67,7 +172,7 @@
       "country": "",
       "home": {
         "id": "1525672-1",
-        "name": "South Africa 247/10 &"
+        "name": "South Africa"
       },
       "away": {
         "id": "1525672-2",
@@ -75,28 +180,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "SA2 is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1546900",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1546900-1",
-        "name": "Hyderabad (India)"
-      },
-      "away": {
-        "id": "1546900-2",
-        "name": "Jharkhand"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "H( is batting",
+      "status_detail": "SA is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
@@ -117,7 +201,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "IND is batting",
+      "status_detail": "SL is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
