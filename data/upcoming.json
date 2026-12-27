@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T06:16:27.092175+00:00",
+  "updated_at": "2026-12-27T13:48:12.926434+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 60,
+  "count": 62,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -624,6 +624,69 @@
       "status_detail": "2/19 - 6:05 PM EST",
       "score": null,
       "venue": "Lee Health Sports Complex",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401878736",
+      "sport": "soccer",
+      "league": "Premier League",
+      "country": "",
+      "home": {
+        "id": "388",
+        "name": "Coventry City"
+      },
+      "away": {
+        "id": "363",
+        "name": "Chelsea"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Coventry Building Society Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879195",
+      "sport": "soccer",
+      "league": "Premier League",
+      "country": "",
+      "home": {
+        "id": "360",
+        "name": "Manchester United"
+      },
+      "away": {
+        "id": "393",
+        "name": "Nottingham Forest"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Old Trafford",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401878735",
+      "sport": "soccer",
+      "league": "Premier League",
+      "country": "",
+      "home": {
+        "id": "384",
+        "name": "Crystal Palace"
+      },
+      "away": {
+        "id": "359",
+        "name": "Arsenal"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Selhurst Park",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -1254,27 +1317,6 @@
       "status_detail": "Scheduled",
       "score": null,
       "venue": "Estadio Olímpico Benito Juárez",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1529240",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1529240-1",
-        "name": "India"
-      },
-      "away": {
-        "id": "1529240-2",
-        "name": "Sri Lanka"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "India v Sri Lanka",
-      "score": null,
-      "venue": "",
       "source": "Kiwi Sports API",
       "watch_links": []
     }
