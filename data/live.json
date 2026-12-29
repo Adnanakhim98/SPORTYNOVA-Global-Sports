@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T21:20:19.257026+00:00",
+  "updated_at": "2026-12-29T03:53:09.273131+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 5,
+  "count": 8,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,44 +19,86 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401893012",
-      "sport": "hockey",
-      "league": "NHL",
+      "id": "401910209",
+      "sport": "basketball",
+      "league": "NBA",
       "country": "",
       "home": {
-        "id": "30",
-        "name": "Minnesota Wild"
+        "id": "21",
+        "name": "Phoenix Suns"
       },
       "away": {
-        "id": "37",
-        "name": "Vegas Golden Knights"
+        "id": "9",
+        "name": "Golden State Warriors"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "10:19 - 3rd",
+      "status_detail": "11:24 - 4th",
       "score": null,
-      "venue": "Grand Casino Arena",
+      "venue": "Mortgage Matchup Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401885352",
-      "sport": "soccer",
-      "league": "Primeira Liga",
+      "id": "401910210",
+      "sport": "basketball",
+      "league": "NBA",
       "country": "",
       "home": {
-        "id": "437",
-        "name": "FC Porto"
+        "id": "7",
+        "name": "Denver Nuggets"
       },
       "away": {
-        "id": "3472",
-        "name": "C.D. Nacional"
+        "id": "16",
+        "name": "Minnesota Timberwolves"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "32'",
+      "status_detail": "7:41 - 1st",
       "score": null,
-      "venue": "Estádio do Dragão",
+      "venue": "Ball Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401893018",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "22",
+        "name": "Vancouver Canucks"
+      },
+      "away": {
+        "id": "8",
+        "name": "Los Angeles Kings"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "12:49 - 2nd",
+      "score": null,
+      "venue": "Rogers Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401873155",
+      "sport": "football",
+      "league": "NFL",
+      "country": "",
+      "home": {
+        "id": "8",
+        "name": "Detroit Lions"
+      },
+      "away": {
+        "id": "19",
+        "name": "New York Giants"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "9:53 - 4th",
+      "score": null,
+      "venue": "Ford Field",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -75,7 +117,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "NZ is batting",
+      "status_detail": "AUS is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
@@ -118,6 +160,27 @@
       "start_time": null,
       "status": "live",
       "status_detail": "SPP is batting",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1546919",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1546919-1",
+        "name": "Saurashtra"
+      },
+      "away": {
+        "id": "1546919-2",
+        "name": "Hyderabad (India)"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "H( is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
