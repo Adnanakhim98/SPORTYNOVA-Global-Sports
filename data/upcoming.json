@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T03:53:09.273131+00:00",
+  "updated_at": "2026-12-29T11:58:45.210913+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 58,
+  "count": 60,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -1023,6 +1023,48 @@
       "status_detail": "Scheduled",
       "score": null,
       "venue": "Stade de l'Aube",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401885357",
+      "sport": "soccer",
+      "league": "Primeira Liga",
+      "country": "",
+      "home": {
+        "id": "21581",
+        "name": "Casa Pia"
+      },
+      "away": {
+        "id": "12698",
+        "name": "FC Famalicao"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Estádio Municipal de Rio Maior",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401885350",
+      "sport": "soccer",
+      "league": "Primeira Liga",
+      "country": "",
+      "home": {
+        "id": "1929",
+        "name": "Benfica"
+      },
+      "away": {
+        "id": "2250",
+        "name": "Sporting CP"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Estádio da Luz",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
