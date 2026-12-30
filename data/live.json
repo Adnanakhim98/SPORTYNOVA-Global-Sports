@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T16:23:18.153657+00:00",
+  "updated_at": "2026-12-30T22:18:23.604211+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 2,
+  "count": 1,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,44 +19,23 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "1568179",
-      "sport": "cricket",
-      "league": "Cricket",
+      "id": "401893030",
+      "sport": "hockey",
+      "league": "NHL",
       "country": "",
       "home": {
-        "id": "1568179-1",
-        "name": "Nepal APF Club"
+        "id": "12",
+        "name": "New York Islanders"
       },
       "away": {
-        "id": "1568179-2",
-        "name": "Sudur Paschim Province"
+        "id": "23",
+        "name": "Washington Capitals"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "SPP is batting",
+      "status_detail": "13:01 - 2nd",
       "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1548870",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1548870-1",
-        "name": "South Africa Women"
-      },
-      "away": {
-        "id": "1548870-2",
-        "name": "India Women"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "IW is batting",
-      "score": null,
-      "venue": "",
+      "venue": "UBS Arena",
       "source": "Kiwi Sports API",
       "watch_links": []
     }
