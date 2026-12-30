@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T19:48:26.295040+00:00",
+  "updated_at": "2026-12-30T01:10:55.638357+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 66,
+  "count": 54,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -18,69 +18,6 @@
   "fetch_errors": [],
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
-    {
-      "id": "401910211",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "1",
-        "name": "Atlanta Hawks"
-      },
-      "away": {
-        "id": "4",
-        "name": "Chicago Bulls"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
-      "score": null,
-      "venue": "State Farm Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910212",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "30",
-        "name": "Charlotte Hornets"
-      },
-      "away": {
-        "id": "19",
-        "name": "Orlando Magic"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
-      "score": null,
-      "venue": "Spectrum Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910213",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "11",
-        "name": "Indiana Pacers"
-      },
-      "away": {
-        "id": "12",
-        "name": "LA Clippers"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
-      "score": null,
-      "venue": "Gainbridge Fieldhouse",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
     {
       "id": "401910214",
       "sport": "basketball",
@@ -267,132 +204,6 @@
       "status_detail": "5/7 - 10:00 PM EDT",
       "score": null,
       "venue": "Moda Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401893019",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "10",
-        "name": "Montreal Canadiens"
-      },
-      "away": {
-        "id": "29",
-        "name": "Columbus Blue Jackets"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
-      "score": null,
-      "venue": "Bell Centre",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401893020",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "14",
-        "name": "Ottawa Senators"
-      },
-      "away": {
-        "id": "9",
-        "name": "Dallas Stars"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
-      "score": null,
-      "venue": "Canadian Tire Centre",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401893021",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "20",
-        "name": "Tampa Bay Lightning"
-      },
-      "away": {
-        "id": "27",
-        "name": "Nashville Predators"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
-      "score": null,
-      "venue": "Benchmark International Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401893022",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "13",
-        "name": "New York Rangers"
-      },
-      "away": {
-        "id": "5",
-        "name": "Detroit Red Wings"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
-      "score": null,
-      "venue": "Madison Square Garden",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401893023",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "16",
-        "name": "Pittsburgh Penguins"
-      },
-      "away": {
-        "id": "7",
-        "name": "Carolina Hurricanes"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
-      "score": null,
-      "venue": "PPG Paints Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401893024",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "4",
-        "name": "Chicago Blackhawks"
-      },
-      "away": {
-        "id": "37",
-        "name": "Vegas Golden Knights"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 8:00 PM EST",
-      "score": null,
-      "venue": "United Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -838,69 +649,6 @@
       "watch_links": []
     },
     {
-      "id": "401879192",
-      "sport": "soccer",
-      "league": "Premier League",
-      "country": "",
-      "home": {
-        "id": "368",
-        "name": "Everton"
-      },
-      "away": {
-        "id": "382",
-        "name": "Manchester City"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Hill Dickinson Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879677",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "392",
-        "name": "Birmingham City"
-      },
-      "away": {
-        "id": "347",
-        "name": "Cardiff City"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "St. Andrew's Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879670",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "376",
-        "name": "Southampton"
-      },
-      "away": {
-        "id": "371",
-        "name": "West Ham United"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "St. Mary's Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
       "id": "401882750",
       "sport": "soccer",
       "league": "La Liga",
@@ -1195,27 +943,6 @@
       "watch_links": []
     },
     {
-      "id": "401885350",
-      "sport": "soccer",
-      "league": "Primeira Liga",
-      "country": "",
-      "home": {
-        "id": "1929",
-        "name": "Benfica"
-      },
-      "away": {
-        "id": "2250",
-        "name": "Sporting CP"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Estádio da Luz",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
       "id": "401878296",
       "sport": "soccer",
       "league": "Scottish Premiership",
@@ -1401,6 +1128,27 @@
       "status_detail": "Scheduled",
       "score": null,
       "venue": "Estadio Olímpico Benito Juárez",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "1548870",
+      "sport": "cricket",
+      "league": "Cricket",
+      "country": "",
+      "home": {
+        "id": "1548870-1",
+        "name": "South Africa Women"
+      },
+      "away": {
+        "id": "1548870-2",
+        "name": "India Women"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "South Africa Women v India Women",
+      "score": null,
+      "venue": "",
       "source": "Kiwi Sports API",
       "watch_links": []
     }

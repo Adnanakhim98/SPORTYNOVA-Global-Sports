@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T19:48:26.295040+00:00",
+  "updated_at": "2026-12-30T01:10:55.638357+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 148,
+  "count": 147,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -368,8 +368,8 @@
         "name": "Chicago Bulls"
       },
       "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
+      "status": "live",
+      "status_detail": "Halftime",
       "score": null,
       "venue": "State Farm Arena",
       "source": "Kiwi Sports API",
@@ -389,8 +389,8 @@
         "name": "Orlando Magic"
       },
       "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
+      "status": "live",
+      "status_detail": "13.4 - 2nd",
       "score": null,
       "venue": "Spectrum Center",
       "source": "Kiwi Sports API",
@@ -410,8 +410,8 @@
         "name": "LA Clippers"
       },
       "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
+      "status": "live",
+      "status_detail": "Halftime",
       "score": null,
       "venue": "Gainbridge Fieldhouse",
       "source": "Kiwi Sports API",
@@ -620,8 +620,8 @@
         "name": "Columbus Blue Jackets"
       },
       "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
+      "status": "live",
+      "status_detail": "12:25 - 2nd",
       "score": null,
       "venue": "Bell Centre",
       "source": "Kiwi Sports API",
@@ -641,8 +641,8 @@
         "name": "Dallas Stars"
       },
       "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
+      "status": "live",
+      "status_detail": "16:06 - 2nd",
       "score": null,
       "venue": "Canadian Tire Centre",
       "source": "Kiwi Sports API",
@@ -662,8 +662,8 @@
         "name": "Nashville Predators"
       },
       "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
+      "status": "live",
+      "status_detail": "18:28 - 2nd",
       "score": null,
       "venue": "Benchmark International Arena",
       "source": "Kiwi Sports API",
@@ -683,8 +683,8 @@
         "name": "Detroit Red Wings"
       },
       "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
+      "status": "live",
+      "status_detail": "20:00 - 2nd",
       "score": null,
       "venue": "Madison Square Garden",
       "source": "Kiwi Sports API",
@@ -704,8 +704,8 @@
         "name": "Carolina Hurricanes"
       },
       "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 7:00 PM EST",
+      "status": "live",
+      "status_detail": "18:11 - 2nd",
       "score": null,
       "venue": "PPG Paints Arena",
       "source": "Kiwi Sports API",
@@ -725,8 +725,8 @@
         "name": "Vegas Golden Knights"
       },
       "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/29 - 8:00 PM EST",
+      "status": "live",
+      "status_detail": "18:41 - 1st",
       "score": null,
       "venue": "United Center",
       "source": "Kiwi Sports API",
@@ -1174,342 +1174,6 @@
       "watch_links": []
     },
     {
-      "id": "401879190",
-      "sport": "soccer",
-      "league": "Premier League",
-      "country": "",
-      "home": {
-        "id": "306",
-        "name": "Hull City"
-      },
-      "away": {
-        "id": "357",
-        "name": "Leeds United"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "18'",
-      "score": null,
-      "venue": "The MKM Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879186",
-      "sport": "soccer",
-      "league": "Premier League",
-      "country": "",
-      "home": {
-        "id": "367",
-        "name": "Tottenham Hotspur"
-      },
-      "away": {
-        "id": "331",
-        "name": "Brighton & Hove Albion"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "19'",
-      "score": null,
-      "venue": "Tottenham Hotspur Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879666",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "352",
-        "name": "Wrexham"
-      },
-      "away": {
-        "id": "365",
-        "name": "Blackburn Rovers"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "90'+1'",
-      "score": null,
-      "venue": "STōK Cae Ras",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879676",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "333",
-        "name": "Bristol City"
-      },
-      "away": {
-        "id": "336",
-        "name": "Stoke City"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "4'",
-      "score": null,
-      "venue": "Ashton Gate",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879675",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "379",
-        "name": "Burnley"
-      },
-      "away": {
-        "id": "314",
-        "name": "Lincoln City"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "3'",
-      "score": null,
-      "venue": "Turf Moor",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879674",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "374",
-        "name": "Derby County"
-      },
-      "away": {
-        "id": "398",
-        "name": "Sheffield United"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "2'",
-      "score": null,
-      "venue": "Pride Park",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879673",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "369",
-        "name": "Middlesbrough"
-      },
-      "away": {
-        "id": "358",
-        "name": "Bolton Wanderers"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "3'",
-      "score": null,
-      "venue": "Riverside Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879672",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "391",
-        "name": "Millwall"
-      },
-      "away": {
-        "id": "385",
-        "name": "Portsmouth"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "3'",
-      "score": null,
-      "venue": "The Den",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879671",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "381",
-        "name": "Norwich City"
-      },
-      "away": {
-        "id": "372",
-        "name": "Charlton Athletic"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "4'",
-      "score": null,
-      "venue": "Carrow Road",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879669",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "318",
-        "name": "Swansea City"
-      },
-      "away": {
-        "id": "334",
-        "name": "Queens Park Rangers"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "3'",
-      "score": null,
-      "venue": "Swansea.com Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879668",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "395",
-        "name": "Watford"
-      },
-      "away": {
-        "id": "380",
-        "name": "Wolverhampton Wanderers"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "3'",
-      "score": null,
-      "venue": "Vicarage Road",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879667",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "383",
-        "name": "West Bromwich Albion"
-      },
-      "away": {
-        "id": "394",
-        "name": "Preston North End"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "3'",
-      "score": null,
-      "venue": "The Hawthorns",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401885357",
-      "sport": "soccer",
-      "league": "Primeira Liga",
-      "country": "",
-      "home": {
-        "id": "21581",
-        "name": "Casa Pia"
-      },
-      "away": {
-        "id": "12698",
-        "name": "FC Famalicao"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "HT",
-      "score": null,
-      "venue": "Estádio Municipal de Rio Maior",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879192",
-      "sport": "soccer",
-      "league": "Premier League",
-      "country": "",
-      "home": {
-        "id": "368",
-        "name": "Everton"
-      },
-      "away": {
-        "id": "382",
-        "name": "Manchester City"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Hill Dickinson Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879677",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "392",
-        "name": "Birmingham City"
-      },
-      "away": {
-        "id": "347",
-        "name": "Cardiff City"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "St. Andrew's Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401879670",
-      "sport": "soccer",
-      "league": "Championship",
-      "country": "",
-      "home": {
-        "id": "376",
-        "name": "Southampton"
-      },
-      "away": {
-        "id": "371",
-        "name": "West Ham United"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "St. Mary's Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
       "id": "401882750",
       "sport": "soccer",
       "league": "La Liga",
@@ -1804,27 +1468,6 @@
       "watch_links": []
     },
     {
-      "id": "401885350",
-      "sport": "soccer",
-      "league": "Primeira Liga",
-      "country": "",
-      "home": {
-        "id": "1929",
-        "name": "Benfica"
-      },
-      "away": {
-        "id": "2250",
-        "name": "Sporting CP"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Estádio da Luz",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
       "id": "401878296",
       "sport": "soccer",
       "league": "Scottish Premiership",
@@ -2014,6 +1657,321 @@
       "watch_links": []
     },
     {
+      "id": "401879190",
+      "sport": "soccer",
+      "league": "Premier League",
+      "country": "",
+      "home": {
+        "id": "306",
+        "name": "Hull City"
+      },
+      "away": {
+        "id": "357",
+        "name": "Leeds United"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "The MKM Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879186",
+      "sport": "soccer",
+      "league": "Premier League",
+      "country": "",
+      "home": {
+        "id": "367",
+        "name": "Tottenham Hotspur"
+      },
+      "away": {
+        "id": "331",
+        "name": "Brighton & Hove Albion"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Tottenham Hotspur Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879192",
+      "sport": "soccer",
+      "league": "Premier League",
+      "country": "",
+      "home": {
+        "id": "368",
+        "name": "Everton"
+      },
+      "away": {
+        "id": "382",
+        "name": "Manchester City"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Hill Dickinson Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879666",
+      "sport": "soccer",
+      "league": "Championship",
+      "country": "",
+      "home": {
+        "id": "352",
+        "name": "Wrexham"
+      },
+      "away": {
+        "id": "365",
+        "name": "Blackburn Rovers"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "STōK Cae Ras",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879676",
+      "sport": "soccer",
+      "league": "Championship",
+      "country": "",
+      "home": {
+        "id": "333",
+        "name": "Bristol City"
+      },
+      "away": {
+        "id": "336",
+        "name": "Stoke City"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Ashton Gate",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879675",
+      "sport": "soccer",
+      "league": "Championship",
+      "country": "",
+      "home": {
+        "id": "379",
+        "name": "Burnley"
+      },
+      "away": {
+        "id": "314",
+        "name": "Lincoln City"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Turf Moor",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879674",
+      "sport": "soccer",
+      "league": "Championship",
+      "country": "",
+      "home": {
+        "id": "374",
+        "name": "Derby County"
+      },
+      "away": {
+        "id": "398",
+        "name": "Sheffield United"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Pride Park",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879673",
+      "sport": "soccer",
+      "league": "Championship",
+      "country": "",
+      "home": {
+        "id": "369",
+        "name": "Middlesbrough"
+      },
+      "away": {
+        "id": "358",
+        "name": "Bolton Wanderers"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Riverside Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879672",
+      "sport": "soccer",
+      "league": "Championship",
+      "country": "",
+      "home": {
+        "id": "391",
+        "name": "Millwall"
+      },
+      "away": {
+        "id": "385",
+        "name": "Portsmouth"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "The Den",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879671",
+      "sport": "soccer",
+      "league": "Championship",
+      "country": "",
+      "home": {
+        "id": "381",
+        "name": "Norwich City"
+      },
+      "away": {
+        "id": "372",
+        "name": "Charlton Athletic"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Carrow Road",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879669",
+      "sport": "soccer",
+      "league": "Championship",
+      "country": "",
+      "home": {
+        "id": "318",
+        "name": "Swansea City"
+      },
+      "away": {
+        "id": "334",
+        "name": "Queens Park Rangers"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Swansea.com Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879668",
+      "sport": "soccer",
+      "league": "Championship",
+      "country": "",
+      "home": {
+        "id": "395",
+        "name": "Watford"
+      },
+      "away": {
+        "id": "380",
+        "name": "Wolverhampton Wanderers"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Vicarage Road",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879667",
+      "sport": "soccer",
+      "league": "Championship",
+      "country": "",
+      "home": {
+        "id": "383",
+        "name": "West Bromwich Albion"
+      },
+      "away": {
+        "id": "394",
+        "name": "Preston North End"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "The Hawthorns",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879677",
+      "sport": "soccer",
+      "league": "Championship",
+      "country": "",
+      "home": {
+        "id": "392",
+        "name": "Birmingham City"
+      },
+      "away": {
+        "id": "347",
+        "name": "Cardiff City"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "St. Andrew's Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879670",
+      "sport": "soccer",
+      "league": "Championship",
+      "country": "",
+      "home": {
+        "id": "376",
+        "name": "Southampton"
+      },
+      "away": {
+        "id": "371",
+        "name": "West Ham United"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "St. Mary's Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
       "id": "401884697",
       "sport": "soccer",
       "league": "Bundesliga",
@@ -2178,6 +2136,48 @@
       "status_detail": "FT",
       "score": null,
       "venue": "Philips Stadion",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401885357",
+      "sport": "soccer",
+      "league": "Primeira Liga",
+      "country": "",
+      "home": {
+        "id": "21581",
+        "name": "Casa Pia"
+      },
+      "away": {
+        "id": "12698",
+        "name": "FC Famalicao"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Estádio Municipal de Rio Maior",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401885350",
+      "sport": "soccer",
+      "league": "Primeira Liga",
+      "country": "",
+      "home": {
+        "id": "1929",
+        "name": "Benfica"
+      },
+      "away": {
+        "id": "2250",
+        "name": "Sporting CP"
+      },
+      "start_time": null,
+      "status": "finished",
+      "status_detail": "FT",
+      "score": null,
+      "venue": "Estádio da Luz",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -3064,27 +3064,6 @@
       "watch_links": []
     },
     {
-      "id": "1525672",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1525672-1",
-        "name": "South Africa"
-      },
-      "away": {
-        "id": "1525672-2",
-        "name": "England"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "ENG is batting",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
       "id": "1568179",
       "sport": "cricket",
       "league": "Cricket",
@@ -3106,21 +3085,21 @@
       "watch_links": []
     },
     {
-      "id": "1548869",
+      "id": "1548870",
       "sport": "cricket",
       "league": "Cricket",
       "country": "",
       "home": {
-        "id": "1548869-1",
+        "id": "1548870-1",
         "name": "South Africa Women"
       },
       "away": {
-        "id": "1548869-2",
+        "id": "1548870-2",
         "name": "India Women"
       },
       "start_time": null,
-      "status": "live",
-      "status_detail": "IW is batting",
+      "status": "upcoming",
+      "status_detail": "South Africa Women v India Women",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",
