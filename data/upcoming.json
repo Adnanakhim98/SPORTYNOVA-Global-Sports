@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T02:54:19.601794+00:00",
+  "updated_at": "2026-12-31T10:08:54.546461+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 87,
+  "count": 112,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -351,48 +351,6 @@
       "status_detail": "1/4 - 8:15 PM EST",
       "score": null,
       "venue": "Lambeau Field",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401893034",
-      "sport": "hockey",
-      "league": "NHL",
-      "country": "",
-      "home": {
-        "id": "8",
-        "name": "Los Angeles Kings"
-      },
-      "away": {
-        "id": "21",
-        "name": "Toronto Maple Leafs"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/30 - 10:00 PM EST",
-      "score": null,
-      "venue": "crypto.com Arena",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910225",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "9",
-        "name": "Golden State Warriors"
-      },
-      "away": {
-        "id": "10",
-        "name": "Houston Rockets"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "12/30 - 10:00 PM EST",
-      "score": null,
-      "venue": "Chase Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -792,6 +750,27 @@
       "status_detail": "2/19 - 6:05 PM EST",
       "score": null,
       "venue": "Lee Health Sports Complex",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879182",
+      "sport": "soccer",
+      "league": "Premier League",
+      "country": "",
+      "home": {
+        "id": "357",
+        "name": "Leeds United"
+      },
+      "away": {
+        "id": "368",
+        "name": "Everton"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Elland Road",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -1384,6 +1363,111 @@
       "watch_links": []
     },
     {
+      "id": "401885340",
+      "sport": "soccer",
+      "league": "Primeira Liga",
+      "country": "",
+      "home": {
+        "id": "2250",
+        "name": "Sporting CP"
+      },
+      "away": {
+        "id": "12215",
+        "name": "Santa Clara"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Estádio José Alvalade",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401878290",
+      "sport": "soccer",
+      "league": "Scottish Premiership",
+      "country": "",
+      "home": {
+        "id": "261",
+        "name": "Dundee"
+      },
+      "away": {
+        "id": "264",
+        "name": "Dundee United"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "The Scot Foam Stadium at Dens Park",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401878289",
+      "sport": "soccer",
+      "league": "Scottish Premiership",
+      "country": "",
+      "home": {
+        "id": "254",
+        "name": "Falkirk"
+      },
+      "away": {
+        "id": "258",
+        "name": "Hibernian"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Falkirk Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401878288",
+      "sport": "soccer",
+      "league": "Scottish Premiership",
+      "country": "",
+      "home": {
+        "id": "262",
+        "name": "Heart of Midlothian"
+      },
+      "away": {
+        "id": "260",
+        "name": "Kilmarnock"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Tynecastle Park",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401878287",
+      "sport": "soccer",
+      "league": "Scottish Premiership",
+      "country": "",
+      "home": {
+        "id": "266",
+        "name": "Motherwell"
+      },
+      "away": {
+        "id": "267",
+        "name": "St Johnstone"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Fir Park",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
       "id": "401946977",
       "sport": "soccer",
       "league": "Brasileirão",
@@ -1657,6 +1741,48 @@
       "watch_links": []
     },
     {
+      "id": "401932555",
+      "sport": "soccer",
+      "league": "MLS",
+      "country": "",
+      "home": {
+        "id": "20232",
+        "name": "Inter Miami CF"
+      },
+      "away": {
+        "id": "18267",
+        "name": "FC Cincinnati"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401943800",
+      "sport": "soccer",
+      "league": "NWSL",
+      "country": "",
+      "home": {
+        "id": "21422",
+        "name": "Angel City FC"
+      },
+      "away": {
+        "id": "15365",
+        "name": "Washington Spirit"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "BMO Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
       "id": "401915364",
       "sport": "soccer",
       "league": "Champions League",
@@ -1842,6 +1968,405 @@
       "status_detail": "Scheduled",
       "score": null,
       "venue": "MHPArena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915483",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "20024",
+        "name": "Ararat-Armenia"
+      },
+      "away": {
+        "id": "3362",
+        "name": "NK Celje"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Vazgen Sargsyan Republican Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915509",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "1895",
+        "name": "Besiktas"
+      },
+      "away": {
+        "id": "5807",
+        "name": "Union St.-Gilloise"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Vodafone Park",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915484",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "622",
+        "name": "Ferencvaros"
+      },
+      "away": {
+        "id": "111",
+        "name": "Juventus"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Groupama Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915480",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "11505",
+        "name": "Jagiellonia Bialystok"
+      },
+      "away": {
+        "id": "167",
+        "name": "Lyon"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Stadion Miejski Bialystok",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915478",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "987",
+        "name": "Lillestrom"
+      },
+      "away": {
+        "id": "349",
+        "name": "AFC Bournemouth"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Arasen Stadion",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915433",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "147",
+        "name": "NEC Nijmegen"
+      },
+      "away": {
+        "id": "1929",
+        "name": "Benfica"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Goffertstadion",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915482",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "435",
+        "name": "Olympiacos"
+      },
+      "away": {
+        "id": "7911",
+        "name": "TSG Hoffenheim"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Georgios Karaiskakis Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915481",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "89",
+        "name": "Real Sociedad"
+      },
+      "away": {
+        "id": "11706",
+        "name": "Viktoria Plzen"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Reale Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915479",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "3746",
+        "name": "SK Sturm Graz"
+      },
+      "away": {
+        "id": "1010",
+        "name": "OFI Crete"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Merkur Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915432",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "441",
+        "name": "Anderlecht"
+      },
+      "away": {
+        "id": "366",
+        "name": "Sunderland"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Lotto Park",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915471",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "140",
+        "name": "AZ Alkmaar"
+      },
+      "away": {
+        "id": "597",
+        "name": "Dinamo Zagreb"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "AFAS Stadion",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915477",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "131",
+        "name": "Bayer Leverkusen"
+      },
+      "away": {
+        "id": "2790",
+        "name": "RB Salzburg"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "BayArena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915475",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "256",
+        "name": "Celtic"
+      },
+      "away": {
+        "id": "176",
+        "name": "Marseille"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Celtic Park",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915472",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "384",
+        "name": "Crystal Palace"
+      },
+      "away": {
+        "id": "433",
+        "name": "Sparta Prague"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Selhurst Park",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915431",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "13083",
+        "name": "Hapoel Be'er"
+      },
+      "away": {
+        "id": "85",
+        "name": "Celta Vigo"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Giulesti Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915474",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "2990",
+        "name": "Lech Poznan"
+      },
+      "away": {
+        "id": "21615",
+        "name": "Torreense"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Municipal Stadium-Poznan",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915473",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "490",
+        "name": "Levski Sofia"
+      },
+      "away": {
+        "id": "103",
+        "name": "AC Milan"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Vasil Levski National Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401915476",
+      "sport": "soccer",
+      "league": "Europa League",
+      "country": "",
+      "home": {
+        "id": "169",
+        "name": "Stade Rennais"
+      },
+      "away": {
+        "id": "617",
+        "name": "Omonia Nicosia"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Roazhon Park",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401945573",
+      "sport": "soccer",
+      "league": "Copa Libertadores",
+      "country": "",
+      "home": {
+        "id": "6051",
+        "name": "Real Potosí"
+      },
+      "away": {
+        "id": "7312",
+        "name": "Melgar"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "Scheduled",
+      "score": null,
+      "venue": "Estadio Víctor Agustín Ugarte",
       "source": "Kiwi Sports API",
       "watch_links": []
     }
