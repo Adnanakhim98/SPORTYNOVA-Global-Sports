@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T22:18:23.604211+00:00",
+  "updated_at": "2026-12-31T02:54:19.601794+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 1,
+  "count": 7,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,23 +19,149 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401893030",
+      "id": "401893031",
       "sport": "hockey",
       "league": "NHL",
       "country": "",
       "home": {
-        "id": "12",
-        "name": "New York Islanders"
+        "id": "26",
+        "name": "Florida Panthers"
       },
       "away": {
-        "id": "23",
-        "name": "Washington Capitals"
+        "id": "2",
+        "name": "Buffalo Sabres"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "13:01 - 2nd",
+      "status_detail": "In SO",
       "score": null,
-      "venue": "UBS Arena",
+      "venue": "Amerant Bank Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401893032",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "1",
+        "name": "Boston Bruins"
+      },
+      "away": {
+        "id": "6",
+        "name": "Edmonton Oilers"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "15:16 - 3rd",
+      "score": null,
+      "venue": "TD Garden",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401893033",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "22",
+        "name": "Vancouver Canucks"
+      },
+      "away": {
+        "id": "124292",
+        "name": "Seattle Kraken"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "10:44 - 1st",
+      "score": null,
+      "venue": "Rogers Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910221",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "28",
+        "name": "Toronto Raptors"
+      },
+      "away": {
+        "id": "27",
+        "name": "Washington Wizards"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "5:49 - 4th",
+      "score": null,
+      "venue": "Scotiabank Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910222",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "4",
+        "name": "Chicago Bulls"
+      },
+      "away": {
+        "id": "2",
+        "name": "Boston Celtics"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "End of 3rd",
+      "score": null,
+      "venue": "United Center",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910223",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "21",
+        "name": "Phoenix Suns"
+      },
+      "away": {
+        "id": "20",
+        "name": "Philadelphia 76ers"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "7:02 - 2nd",
+      "score": null,
+      "venue": "Mortgage Matchup Center",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910224",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "26",
+        "name": "Utah Jazz"
+      },
+      "away": {
+        "id": "18",
+        "name": "New York Knicks"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "6:34 - 2nd",
+      "score": null,
+      "venue": "Delta Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     }
