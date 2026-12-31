@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T18:00:20.851565+00:00",
+  "updated_at": "2026-12-31T23:24:28.027195+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 0,
+  "count": 3,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -17,5 +17,69 @@
   ],
   "fetch_errors": [],
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
-  "matches": []
+  "matches": [
+    {
+      "id": "401891812",
+      "sport": "hockey",
+      "league": "NHL",
+      "country": "",
+      "home": {
+        "id": "129764",
+        "name": "Utah Mammoth"
+      },
+      "away": {
+        "id": "17",
+        "name": "Colorado Avalanche"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "20:00 - 1st",
+      "score": null,
+      "venue": "Rice-Eccles Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910230",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "16",
+        "name": "Minnesota Timberwolves"
+      },
+      "away": {
+        "id": "7",
+        "name": "Denver Nuggets"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "2:54 - 4th",
+      "score": null,
+      "venue": "Target Center",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910231",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "23",
+        "name": "Sacramento Kings"
+      },
+      "away": {
+        "id": "17",
+        "name": "Brooklyn Nets"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "4:09 - 1st",
+      "score": null,
+      "venue": "Golden 1 Center",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    }
+  ]
 }
