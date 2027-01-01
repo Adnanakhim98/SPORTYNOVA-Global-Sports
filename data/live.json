@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T03:55:00.772120+00:00",
+  "updated_at": "2027-01-01T12:08:14.690922+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 3,
+  "count": 2,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,65 +19,44 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401873156",
-      "sport": "football",
-      "league": "NFL",
+      "id": "1568180",
+      "sport": "cricket",
+      "league": "Cricket",
       "country": "",
       "home": {
-        "id": "4",
-        "name": "Cincinnati Bengals"
+        "id": "1568180-1",
+        "name": "Madhesh Province"
       },
       "away": {
-        "id": "33",
-        "name": "Baltimore Ravens"
+        "id": "1568180-2",
+        "name": "Nepal Police Club"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "6:31 - 4th",
+      "status_detail": "NPC is batting",
       "score": null,
-      "venue": "Paycor Stadium",
+      "venue": "",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401893041",
-      "sport": "hockey",
-      "league": "NHL",
+      "id": "1568181",
+      "sport": "cricket",
+      "league": "Cricket",
       "country": "",
       "home": {
-        "id": "9",
-        "name": "Dallas Stars"
+        "id": "1568181-1",
+        "name": "Lumbini Province"
       },
       "away": {
-        "id": "13",
-        "name": "New York Rangers"
+        "id": "1568181-2",
+        "name": "Nepal APF Club"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "End of 2nd",
+      "status_detail": "NAC is batting",
       "score": null,
-      "venue": "American Airlines Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401910234",
-      "sport": "basketball",
-      "league": "NBA",
-      "country": "",
-      "home": {
-        "id": "21",
-        "name": "Phoenix Suns"
-      },
-      "away": {
-        "id": "18",
-        "name": "New York Knicks"
-      },
-      "start_time": null,
-      "status": "live",
-      "status_detail": "3:38 - 3rd",
-      "score": null,
-      "venue": "Mortgage Matchup Center",
+      "venue": "",
       "source": "Kiwi Sports API",
       "watch_links": []
     }

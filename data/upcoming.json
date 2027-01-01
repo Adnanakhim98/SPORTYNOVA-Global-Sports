@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T03:55:00.772120+00:00",
+  "updated_at": "2027-01-01T12:08:14.690922+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 113,
+  "count": 111,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -2346,48 +2346,6 @@
       "status_detail": "Scheduled",
       "score": null,
       "venue": "Estadio Víctor Agustín Ugarte",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1568180",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1568180-1",
-        "name": "Madhesh Province"
-      },
-      "away": {
-        "id": "1568180-2",
-        "name": "Nepal Police Club"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Madhesh Province v Nepal Police Club",
-      "score": null,
-      "venue": "",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "1568181",
-      "sport": "cricket",
-      "league": "Cricket",
-      "country": "",
-      "home": {
-        "id": "1568181-1",
-        "name": "Lumbini Province"
-      },
-      "away": {
-        "id": "1568181-2",
-        "name": "Nepal APF Club"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Lumbini Province v Nepal APF Club",
-      "score": null,
-      "venue": "",
       "source": "Kiwi Sports API",
       "watch_links": []
     }
