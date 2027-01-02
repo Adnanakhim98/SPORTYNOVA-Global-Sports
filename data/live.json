@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T08:06:45.903021+00:00",
+  "updated_at": "2027-01-02T15:37:46.044393+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 2,
+  "count": 13,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,6 +19,237 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
+      "id": "401879185",
+      "sport": "soccer",
+      "league": "Premier League",
+      "country": "",
+      "home": {
+        "id": "359",
+        "name": "Arsenal"
+      },
+      "away": {
+        "id": "373",
+        "name": "Ipswich Town"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "37'",
+      "score": null,
+      "venue": "Emirates Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879184",
+      "sport": "soccer",
+      "league": "Premier League",
+      "country": "",
+      "home": {
+        "id": "337",
+        "name": "Brentford"
+      },
+      "away": {
+        "id": "384",
+        "name": "Crystal Palace"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "37'",
+      "score": null,
+      "venue": "Gtech Community Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879181",
+      "sport": "soccer",
+      "league": "Premier League",
+      "country": "",
+      "home": {
+        "id": "364",
+        "name": "Liverpool"
+      },
+      "away": {
+        "id": "388",
+        "name": "Coventry City"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "37'",
+      "score": null,
+      "venue": "Anfield",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879179",
+      "sport": "soccer",
+      "league": "Premier League",
+      "country": "",
+      "home": {
+        "id": "393",
+        "name": "Nottingham Forest"
+      },
+      "away": {
+        "id": "370",
+        "name": "Fulham"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "37'",
+      "score": null,
+      "venue": "The City Ground",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401879178",
+      "sport": "soccer",
+      "league": "Premier League",
+      "country": "",
+      "home": {
+        "id": "366",
+        "name": "Sunderland"
+      },
+      "away": {
+        "id": "306",
+        "name": "Hull City"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "36'",
+      "score": null,
+      "venue": "Stadium of Light",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401882753",
+      "sport": "soccer",
+      "league": "La Liga",
+      "country": "",
+      "home": {
+        "id": "1538",
+        "name": "Levante"
+      },
+      "away": {
+        "id": "94",
+        "name": "Valencia"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "22'",
+      "score": null,
+      "venue": "Estadi Ciutat de València",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401875014",
+      "sport": "soccer",
+      "league": "Serie A",
+      "country": "",
+      "home": {
+        "id": "109",
+        "name": "Fiorentina"
+      },
+      "away": {
+        "id": "112",
+        "name": "Lazio"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "75'",
+      "score": null,
+      "venue": "Stadio Artemio Franchi",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401875042",
+      "sport": "soccer",
+      "league": "Serie A",
+      "country": "",
+      "home": {
+        "id": "239",
+        "name": "Torino"
+      },
+      "away": {
+        "id": "17530",
+        "name": "Venezia"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "76'",
+      "score": null,
+      "venue": "Stadio Olimpico Grande Torino",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401878289",
+      "sport": "soccer",
+      "league": "Scottish Premiership",
+      "country": "",
+      "home": {
+        "id": "254",
+        "name": "Falkirk"
+      },
+      "away": {
+        "id": "258",
+        "name": "Hibernian"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "37'",
+      "score": null,
+      "venue": "Falkirk Stadium",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401878288",
+      "sport": "soccer",
+      "league": "Scottish Premiership",
+      "country": "",
+      "home": {
+        "id": "262",
+        "name": "Heart of Midlothian"
+      },
+      "away": {
+        "id": "260",
+        "name": "Kilmarnock"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "37'",
+      "score": null,
+      "venue": "Tynecastle Park",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401878287",
+      "sport": "soccer",
+      "league": "Scottish Premiership",
+      "country": "",
+      "home": {
+        "id": "266",
+        "name": "Motherwell"
+      },
+      "away": {
+        "id": "267",
+        "name": "St Johnstone"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "36'",
+      "score": null,
+      "venue": "Fir Park",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
       "id": "1568180",
       "sport": "cricket",
       "league": "Cricket",
@@ -33,7 +264,7 @@
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "MP is batting",
+      "status_detail": "NPC is batting",
       "score": null,
       "venue": "",
       "source": "Kiwi Sports API",

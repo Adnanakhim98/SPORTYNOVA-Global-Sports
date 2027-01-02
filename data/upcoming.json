@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T08:06:45.903021+00:00",
+  "updated_at": "2027-01-02T15:37:46.044393+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 98,
+  "count": 90,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -18,69 +18,6 @@
   "fetch_errors": [],
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
-    {
-      "id": "401942633",
-      "sport": "basketball",
-      "league": "WNBA",
-      "country": "",
-      "home": {
-        "id": "131935",
-        "name": "Toronto Tempo"
-      },
-      "away": {
-        "id": "16",
-        "name": "Washington Mystics"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "5/7 - 7:30 PM EDT",
-      "score": null,
-      "venue": "Coca-Cola Coliseum",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401942634",
-      "sport": "basketball",
-      "league": "WNBA",
-      "country": "",
-      "home": {
-        "id": "4",
-        "name": "Houston Comets"
-      },
-      "away": {
-        "id": "9",
-        "name": "New York Liberty"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "5/7 - 7:30 PM EDT",
-      "score": null,
-      "venue": "Toyota Center (Houston)",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401942635",
-      "sport": "basketball",
-      "league": "WNBA",
-      "country": "",
-      "home": {
-        "id": "132052",
-        "name": "Portland Fire"
-      },
-      "away": {
-        "id": "11",
-        "name": "Phoenix Mercury"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "5/7 - 10:00 PM EDT",
-      "score": null,
-      "venue": "Moda Center",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
     {
       "id": "401873160",
       "sport": "football",
@@ -393,6 +330,69 @@
       "status_detail": "1/4 - 8:15 PM EST",
       "score": null,
       "venue": "Lambeau Field",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401942633",
+      "sport": "basketball",
+      "league": "WNBA",
+      "country": "",
+      "home": {
+        "id": "131935",
+        "name": "Toronto Tempo"
+      },
+      "away": {
+        "id": "16",
+        "name": "Washington Mystics"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "5/7 - 7:30 PM EDT",
+      "score": null,
+      "venue": "Coca-Cola Coliseum",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401942634",
+      "sport": "basketball",
+      "league": "WNBA",
+      "country": "",
+      "home": {
+        "id": "4",
+        "name": "Houston Comets"
+      },
+      "away": {
+        "id": "9",
+        "name": "New York Liberty"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "5/7 - 7:30 PM EDT",
+      "score": null,
+      "venue": "Toyota Center (Houston)",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401942635",
+      "sport": "basketball",
+      "league": "WNBA",
+      "country": "",
+      "home": {
+        "id": "132052",
+        "name": "Portland Fire"
+      },
+      "away": {
+        "id": "11",
+        "name": "Phoenix Mercury"
+      },
+      "start_time": null,
+      "status": "upcoming",
+      "status_detail": "5/7 - 10:00 PM EDT",
+      "score": null,
+      "venue": "Moda Center",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -733,44 +733,23 @@
       "watch_links": []
     },
     {
-      "id": "401882750",
+      "id": "401878729",
       "sport": "soccer",
-      "league": "La Liga",
+      "league": "Premier League",
       "country": "",
       "home": {
-        "id": "101",
-        "name": "Rayo Vallecano"
+        "id": "349",
+        "name": "AFC Bournemouth"
       },
       "away": {
-        "id": "1068",
-        "name": "Atlético Madrid"
+        "id": "362",
+        "name": "Aston Villa"
       },
       "start_time": null,
       "status": "upcoming",
       "status_detail": "Scheduled",
       "score": null,
-      "venue": "Estadio de Vallecas",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401882753",
-      "sport": "soccer",
-      "league": "La Liga",
-      "country": "",
-      "home": {
-        "id": "1538",
-        "name": "Levante"
-      },
-      "away": {
-        "id": "94",
-        "name": "Valencia"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Estadi Ciutat de València",
+      "venue": "Vitality Stadium",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -834,69 +813,6 @@
       "status_detail": "Scheduled",
       "score": null,
       "venue": "Signal Iduna Park",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401875057",
-      "sport": "soccer",
-      "league": "Serie A",
-      "country": "",
-      "home": {
-        "id": "2925",
-        "name": "Cagliari"
-      },
-      "away": {
-        "id": "3263",
-        "name": "Genoa"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Unipol Domus",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401875014",
-      "sport": "soccer",
-      "league": "Serie A",
-      "country": "",
-      "home": {
-        "id": "109",
-        "name": "Fiorentina"
-      },
-      "away": {
-        "id": "112",
-        "name": "Lazio"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Stadio Artemio Franchi",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401875042",
-      "sport": "soccer",
-      "league": "Serie A",
-      "country": "",
-      "home": {
-        "id": "239",
-        "name": "Torino"
-      },
-      "away": {
-        "id": "17530",
-        "name": "Venezia"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Stadio Olimpico Grande Torino",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
@@ -1086,90 +1002,6 @@
       "status_detail": "Scheduled",
       "score": null,
       "venue": "Estádio José Alvalade",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401878290",
-      "sport": "soccer",
-      "league": "Scottish Premiership",
-      "country": "",
-      "home": {
-        "id": "261",
-        "name": "Dundee"
-      },
-      "away": {
-        "id": "264",
-        "name": "Dundee United"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "The Scot Foam Stadium at Dens Park",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401878289",
-      "sport": "soccer",
-      "league": "Scottish Premiership",
-      "country": "",
-      "home": {
-        "id": "254",
-        "name": "Falkirk"
-      },
-      "away": {
-        "id": "258",
-        "name": "Hibernian"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Falkirk Stadium",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401878288",
-      "sport": "soccer",
-      "league": "Scottish Premiership",
-      "country": "",
-      "home": {
-        "id": "262",
-        "name": "Heart of Midlothian"
-      },
-      "away": {
-        "id": "260",
-        "name": "Kilmarnock"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Tynecastle Park",
-      "source": "Kiwi Sports API",
-      "watch_links": []
-    },
-    {
-      "id": "401878287",
-      "sport": "soccer",
-      "league": "Scottish Premiership",
-      "country": "",
-      "home": {
-        "id": "266",
-        "name": "Motherwell"
-      },
-      "away": {
-        "id": "267",
-        "name": "St Johnstone"
-      },
-      "start_time": null,
-      "status": "upcoming",
-      "status_detail": "Scheduled",
-      "score": null,
-      "venue": "Fir Park",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
