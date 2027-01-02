@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T20:14:29.017565+00:00",
+  "updated_at": "2027-01-02T01:25:54.991089+00:00",
   "source": "https://kiwi-sports.mak2st.workers.dev",
-  "count": 5,
+  "count": 6,
   "sports_requested": [
     "basketball",
     "soccer",
@@ -19,65 +19,86 @@
   "notice": "Coverage depends on upstream provider; stream links appear only when manually supplied as authorized.",
   "matches": [
     {
-      "id": "401893042",
+      "id": "401893046",
       "sport": "hockey",
       "league": "NHL",
       "country": "",
       "home": {
-        "id": "27",
-        "name": "Nashville Predators"
+        "id": "16",
+        "name": "Pittsburgh Penguins"
       },
       "away": {
-        "id": "26",
-        "name": "Florida Panthers"
+        "id": "30",
+        "name": "Minnesota Wild"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "16:12 - 2nd",
+      "status_detail": "8:56 - 3rd",
       "score": null,
-      "venue": "Bridgestone Arena",
+      "venue": "PPG Paints Arena",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401893043",
-      "sport": "hockey",
-      "league": "NHL",
+      "id": "401910236",
+      "sport": "basketball",
+      "league": "NBA",
       "country": "",
       "home": {
-        "id": "4",
-        "name": "Chicago Blackhawks"
+        "id": "8",
+        "name": "Detroit Pistons"
       },
       "away": {
-        "id": "1",
-        "name": "Boston Bruins"
+        "id": "19",
+        "name": "Orlando Magic"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "16:37 - 1st",
+      "status_detail": "5:47 - 2nd",
       "score": null,
-      "venue": "United Center",
+      "venue": "Little Caesars Arena",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
     {
-      "id": "401879182",
-      "sport": "soccer",
-      "league": "Premier League",
+      "id": "401910237",
+      "sport": "basketball",
+      "league": "NBA",
       "country": "",
       "home": {
-        "id": "357",
-        "name": "Leeds United"
+        "id": "28",
+        "name": "Toronto Raptors"
       },
       "away": {
-        "id": "368",
-        "name": "Everton"
+        "id": "12",
+        "name": "LA Clippers"
       },
       "start_time": null,
       "status": "live",
-      "status_detail": "14'",
+      "status_detail": "5:55 - 2nd",
       "score": null,
-      "venue": "Elland Road",
+      "venue": "Scotiabank Arena",
+      "source": "Kiwi Sports API",
+      "watch_links": []
+    },
+    {
+      "id": "401910238",
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "",
+      "home": {
+        "id": "15",
+        "name": "Milwaukee Bucks"
+      },
+      "away": {
+        "id": "20",
+        "name": "Philadelphia 76ers"
+      },
+      "start_time": null,
+      "status": "live",
+      "status_detail": "5:05 - 1st",
+      "score": null,
+      "venue": "Fiserv Forum",
       "source": "Kiwi Sports API",
       "watch_links": []
     },
